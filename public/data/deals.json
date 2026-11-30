@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-11-29T20:40:41.573Z",
+  "updatedAt": "2026-11-30T08:40:28.225Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_xolotaco5",
@@ -33,27 +33,6 @@
           "address": "1214 Ashford Avenue, CondadoSan Juan 00907PR",
           "latitude": 18.4555508,
           "longitude": -66.0734943
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_AmericoGastrobar1",
-      "source": "gustazos",
-      "restaurant": "Américo Gastrobar - La Placita de Santurce",
-      "offer": "$20 por Delicioso plato criollo que incluye: Lechón + Arroz con gandules + Morcilla + Longaniza + Yuca hervida + Pastel + 1 Botella de agua",
-      "price": 20,
-      "discount": 43,
-      "image": "https://images.gustazos.com/storage/2026-10/6ada5550b9259_layer-3-0002-img-0426.jpg",
-      "logo": "https://images.gustazos.com/storage/2026-10/6ada554c817b0_americo.png",
-      "url": "https://www.gustazos.com/deals/Restaurants_AmericoGastrobar1",
-      "saleEndsAt": "2026-11-30T04:00:00.000Z",
-      "redemptionHours": [],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_AmericoGastrobar1:1",
-          "address": "La Placita de Santurce, 250 Calle DuffautSan Juan 00907PR",
-          "latitude": 18.45073,
-          "longitude": -66.07114
         }
       ]
     },
@@ -254,29 +233,6 @@
           "address": "Carr. Enrique Laguerre, Carr. 111 Km 17.9San Sebastián 00685PR",
           "latitude": 18.346813453663366,
           "longitude": -67.0006947444419
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_twincupcakes1",
-      "source": "gustazos",
-      "restaurant": "Twin Cupcakes - Las Piedras",
-      "offer": "$30 por Desayuno ‘Gratitud a la Mesa’ para 2 personas, que incluye: Huevos revueltos + 2 Tostadas con mantequilla + 1 Tostada francesa con topping (escoger entre: Pumpkin o fresas con crema) + Escoge tu proteína entre: Jamón o tocineta + 2 Bebidas a escoger entre: Café o jugo de china + 2 Cupcakes de vainilla",
-      "price": 30,
-      "discount": 49,
-      "image": "https://images.gustazos.com/storage/2026-11/6af7a8e563456_layer-3-0000-twin-cupcakes.jpg",
-      "logo": "https://images.gustazos.com/storage/2026-11/6af7a8cf03469_tcup.png",
-      "url": "https://www.gustazos.com/deals/Restaurants_twincupcakes1",
-      "saleEndsAt": "2026-11-30T04:00:00.000Z",
-      "redemptionHours": [
-        "martes a sábado de 8:00 a.m. a 2:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_twincupcakes1:1",
-          "address": "126 Calle Jose Celso Barbosa, local 1Las Piedras 00771PR",
-          "latitude": 18.17744844329154,
-          "longitude": -65.8621003580681
         }
       ]
     },
