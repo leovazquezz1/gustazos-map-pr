@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-11-30T08:40:28.225Z",
+  "updatedAt": "2026-12-01T02:32:14.125Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_xolotaco5",
@@ -237,6 +237,29 @@
       ]
     },
     {
+      "id": "gustazos:Restaurants_enfurecida37",
+      "source": "gustazos",
+      "restaurant": "La Vaca Enfurecida - San Juan",
+      "offer": "$59 por 1 Tomahawk de 2 ½ libras para 2 personas con 1 ensalada de la casa + 2 Acompañantes a escoger entre: Majado de viandas, arroz mamposteao, tostones de pana o plátano, papas fritas o batatas fritas + 2 Bebidas a escoger entre: mojito tradicional, sangría, margarita, botella de agua o refresco",
+      "price": 59,
+      "discount": 51,
+      "image": "https://images.gustazos.com/storage/2026-10/6ac7f2d8b5408_6a10926bd1617-68fba1b77a65a-68a8c54b3b31d-dealpic-lavacaenfurecida8.jpg",
+      "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/128000/99805/33932d1487477dff823ca34e12b728a7.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_enfurecida37",
+      "saleEndsAt": "2026-12-15T05:00:00.000Z",
+      "redemptionHours": [
+        "lunes a domingo de 1:00 p.m. a 7:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_enfurecida37:1",
+          "address": "Calle del TrenSan Juan rojo 00901PR",
+          "latitude": 18.46533739772697,
+          "longitude": -66.10614260737334
+        }
+      ]
+    },
+    {
       "id": "gustazos:Restaurants_LaLata11",
       "source": "gustazos",
       "restaurant": "La Lata - 4 Localidades",
@@ -290,7 +313,7 @@
       "image": "https://images.gustazos.com/storage/2026-10/6ae3afa989016_6aac2f07114e6-6a6a34678b0bc-6a0e1fbaa1f55-69ca9e4ec1634-6983bdc534833-69457904d6853-68d4cfd398c7b-687fb1336f88e-682c9358927af-dealpic-nacho-libre.jpg",
       "logo": "https://images.gustazos.com/storage/2025-05/682c9354d3b3d_logo-template-300x300-42-.jpg",
       "url": "https://www.gustazos.com/deals/Restaurants_NachoLibre10",
-      "saleEndsAt": "2026-12-02T05:00:00.000Z",
+      "saleEndsAt": "2026-12-09T05:00:00.000Z",
       "redemptionHours": [
         "martes a jueves de 11:00 a.m. a 10:00 p.m.",
         "viernes de 11:00 a.m. a 12:00 a.m.",
@@ -588,6 +611,29 @@
       ]
     },
     {
+      "id": "gustazos:Restaurants_PuestadelSol16",
+      "source": "gustazos",
+      "restaurant": "Restaurante Puesta del Sol - Cabo Rojo",
+      "offer": "$39 por 2 Platos principales a escoger entre: Filete de chillo, pechuga a la plancha, mero, salmón o pechuga a la parmesana + 1 Acompañante por plato a escoger entre: Tostones, papas trufadas, majado de viandas, arroz mamposteao, batata frita o yuca frita + 2 Bebidas a escoger entre: Sangría o mojitos de la casa + 1 Postre para compartir, a escoger entre flan de vainilla o flan de queso",
+      "price": 39,
+      "discount": 51,
+      "image": "https://images.gustazos.com/storage/2026-11/6aee243de7e5c_69ebe60366132-6978d567afe48-sol05-dealpic.jpg",
+      "logo": "https://images.gustazos.com/storage/2025-05/6823b40db0a82_logo-template-300x300-40-.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_PuestadelSol16",
+      "saleEndsAt": "2026-12-15T04:00:00.000Z",
+      "redemptionHours": [
+        "lunes a domingo de 12:00 p.m. a 12:00 a.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_PuestadelSol16:1",
+          "address": "Carr 102 Km 14.0 Joyudacabo rojo 00623PR",
+          "latitude": 18.1169478,
+          "longitude": -67.1833913
+        }
+      ]
+    },
+    {
       "id": "gustazos:Restaurants_dizucchero23",
       "source": "gustazos",
       "restaurant": "Di Zucchero - Condado",
@@ -785,7 +831,7 @@
       "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/db03615e-25e2-4bd8-62ec-08df41c48d6f/5a8a8a37.jpg",
       "logo": null,
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/db03615e-25e2-4bd8-62ec-08df41c48d6f",
-      "saleEndsAt": "2026-12-02T03:59:00.000Z",
+      "saleEndsAt": "2026-12-13T03:59:00.000Z",
       "redemptionHours": [
         "Lunes a Domingo de 12:00 p.m. a 12:00 a.m."
       ],
@@ -831,7 +877,7 @@
       "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/18eebf1b-e078-40d0-e952-08df44e005a8/19fbe6ec.jpg",
       "logo": null,
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/18eebf1b-e078-40d0-e952-08df44e005a8",
-      "saleEndsAt": "2026-12-01T03:59:00.000Z",
+      "saleEndsAt": "2026-12-08T03:59:00.000Z",
       "redemptionHours": [
         "lunes a domingos de 11:00 a.m. a 11:00 p.m."
       ],
@@ -854,7 +900,7 @@
       "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/51d93c19-d064-4c04-89b6-08df46407cf5/a58d71e5.jpg",
       "logo": null,
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/51d93c19-d064-4c04-89b6-08df46407cf5",
-      "saleEndsAt": "2026-12-06T03:59:00.000Z",
+      "saleEndsAt": "2026-12-09T03:59:00.000Z",
       "redemptionHours": [
         "lunes a jueves de 11:00am a 10:00pm."
       ],
@@ -877,7 +923,7 @@
       "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/0fa16a22-b228-4204-775f-08df466ab247/a58d71e5.jpg",
       "logo": null,
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/0fa16a22-b228-4204-775f-08df466ab247",
-      "saleEndsAt": "2026-12-07T03:59:00.000Z",
+      "saleEndsAt": "2026-12-08T03:59:00.000Z",
       "redemptionHours": [
         "lunes a jueves de 11:00am a 10:00pm."
       ],
@@ -900,7 +946,7 @@
       "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/2e1f6bf3-8829-4d2a-eefb-08df471453fc/5c354236.jpg",
       "logo": null,
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/2e1f6bf3-8829-4d2a-eefb-08df471453fc",
-      "saleEndsAt": "2026-12-09T03:59:00.000Z",
+      "saleEndsAt": "2026-12-13T03:59:00.000Z",
       "redemptionHours": [
         "Lunes a domingo de 11:00 a.m. a 9:00 p.m."
       ],
@@ -923,7 +969,7 @@
       "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/d6b2e340-177f-4dbd-0a56-08df497bace9/79783967.png",
       "logo": null,
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/d6b2e340-177f-4dbd-0a56-08df497bace9",
-      "saleEndsAt": "2026-12-06T03:59:00.000Z",
+      "saleEndsAt": "2026-12-13T03:59:00.000Z",
       "redemptionHours": [
         "lunes a domingos, cerrado los miércoles de 11:00 a.m. a 11:00 p.m."
       ],
