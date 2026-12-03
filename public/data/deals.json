@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-02T02:59:26.114Z",
+  "updatedAt": "2026-12-03T07:46:47.519Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_dipeawings13",
@@ -430,6 +430,30 @@
       ]
     },
     {
+      "id": "gustazos:Restaurants_caribebargrill21",
+      "source": "gustazos",
+      "restaurant": "Caribe Bar & Grill - Bolera Caribe, Ponce",
+      "offer": "$25 por 2 Platos principales a escoger entre: Filete de dorado, Pechuga al grill, Carne frita o Chuletas + Ensalada y 1 acompañante por plato a escoger entre: Arroz blanco y habichuelas, tostones regulares o de yuca, arroz del día, amarillos, vegetales, batatas o papas fritas + 1 Flan de vainilla o queso para compartir + 2 Bebidas a escoger entre: Cervezas Medalla, refrescos o agua",
+      "price": 25,
+      "discount": 46,
+      "image": "https://images.gustazos.com/storage/2026-11/6b07357670629_6a6131816285c-6a31567b6d86a-69fe1f5128304-69c5635be4842-699de85a0073d-695e847ed0b42-dealpic-caribe.jpg",
+      "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/128000/99762/67bc1c3b5bead74d97c94a7df87c8f60.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_caribebargrill21",
+      "saleEndsAt": "2026-12-18T04:00:00.000Z",
+      "redemptionHours": [
+        "lunes a viernes de 11:00 a.m. a 7:00 p.m.",
+        "sábados y domingos de 12:00 p.m. a 7:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_caribebargrill21:1",
+          "address": "2004 Carr. #506, Coto Laurel, Autopista Luis A. Ferré, Salida 95Ponce 00780PR",
+          "latitude": 18.044729724659735,
+          "longitude": -66.5517471342997
+        }
+      ]
+    },
+    {
       "id": "gustazos:Restaurants_kannella17",
       "source": "gustazos",
       "restaurant": "Repostería Kannella - 7 Localidades",
@@ -634,6 +658,29 @@
       ]
     },
     {
+      "id": "gustazos:Restaurants_pokemoto9",
+      "source": "gustazos",
+      "restaurant": "Pokémoto Hawaiian Poké - Condado",
+      "offer": "$9.99 por un 'Poke Bowl' de 24oz que incluye: Huevo, aguacate, pepino, maíz, cebolla, salsa pokemoto chojang, repollo, rábano, jengibre y bolita de arroz + 1 Botella de agua Dasani",
+      "price": 9.99,
+      "discount": null,
+      "image": "https://images.gustazos.com/storage/2026-11/6b00764b0d839_biodermal-clinic-2-.png",
+      "logo": "https://images.gustazos.com/storage/2025-08/68b19c03c9c6b_pokemoto01-300x300.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_pokemoto9",
+      "saleEndsAt": "2026-12-19T05:00:00.000Z",
+      "redemptionHours": [
+        "lunes a domingo de 10:00 a.m. a 10:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_pokemoto9:1",
+          "address": "1503 Calle LoízaSan Juan 00911PR",
+          "latitude": 18.45216299762175,
+          "longitude": -66.06352175889555
+        }
+      ]
+    },
+    {
       "id": "gustazos:Restaurants_dizucchero23",
       "source": "gustazos",
       "restaurant": "Di Zucchero - Condado",
@@ -799,29 +846,6 @@
       ]
     },
     {
-      "id": "oferta-del-dia:2e6d3baf-aa89-4234-73cd-08df43f46258",
-      "source": "oferta-del-dia",
-      "restaurant": "Julieta's Bar & Restaurant",
-      "offer": "Julieta’s Bar & Restaurant: ¡El plan perfecto para compartir, disfrutar y brindar! Certificado de $30 para consumo abierto en el menú",
-      "price": 15,
-      "discount": 50,
-      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/2e6d3baf-aa89-4234-73cd-08df43f46258/f8c251a2.jpg",
-      "logo": null,
-      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/2e6d3baf-aa89-4234-73cd-08df43f46258",
-      "saleEndsAt": "2026-12-03T03:59:00.000Z",
-      "redemptionHours": [
-        "miércoles de 4:00 p.m. a 10:00 p.m / jueves a sábado de 4:00 p.m. a 12:00 a.m. / Domingos de 12:00 m.d. a 8:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "oferta-del-dia:2e6d3baf-aa89-4234-73cd-08df43f46258:1",
-          "address": "Calle Cerra 621, San Juan, PR 00907",
-          "latitude": 18.4518053,
-          "longitude": -66.0797351
-        }
-      ]
-    },
-    {
       "id": "oferta-del-dia:18eebf1b-e078-40d0-e952-08df44e005a8",
       "source": "oferta-del-dia",
       "restaurant": "La Catrina",
@@ -933,6 +957,52 @@
           "address": "152 Fernandez Garcia, Luquillo, PR 00773",
           "latitude": 18.3757351,
           "longitude": -65.715152
+        }
+      ]
+    },
+    {
+      "id": "oferta-del-dia:6772251a-b5ee-434e-eafc-08df4ef09d7a",
+      "source": "oferta-del-dia",
+      "restaurant": "Richie’s Restaurant",
+      "offer": "Richie’s Restaurant: ¡Que esta Navidad esté llena de sabores! Certificado de $40 para Consumo Abierto de Comida y Bebida",
+      "price": 20,
+      "discount": 50,
+      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/6772251a-b5ee-434e-eafc-08df4ef09d7a/f825bff8.jpg",
+      "logo": null,
+      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/6772251a-b5ee-434e-eafc-08df4ef09d7a",
+      "saleEndsAt": "2026-12-17T03:59:00.000Z",
+      "redemptionHours": [
+        "lunes a viernes de 11:00 a.m. a 9:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "oferta-del-dia:6772251a-b5ee-434e-eafc-08df4ef09d7a:1",
+          "address": "968 Carre K.M 2.0, Las Coles, Río Grande, PR 00745",
+          "latitude": 18.3839299,
+          "longitude": -65.7702189
+        }
+      ]
+    },
+    {
+      "id": "oferta-del-dia:635490c7-bb79-4c73-76e4-08df4eef425a",
+      "source": "oferta-del-dia",
+      "restaurant": "La Garita Waterfront Bar & Rest, Toa Baja",
+      "offer": "La Garita Waterfront Bar & Rest: ¡Una Navidad memorable comienza con una mesa especial! Disfruta de (2) Platos a escoger + Acompañante + 2 Bebidas",
+      "price": 26,
+      "discount": null,
+      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/635490c7-bb79-4c73-76e4-08df4eef425a/da80246c.jpg",
+      "logo": null,
+      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/635490c7-bb79-4c73-76e4-08df4eef425a",
+      "saleEndsAt": "2026-12-18T03:59:00.000Z",
+      "redemptionHours": [
+        "lunes, jueves y viernes de 12:00 m.d. a 7:00 p.m. y sabados de 4:00 p.m. a 9:00 p.m. Martes y miércoles cerrados."
+      ],
+      "locations": [
+        {
+          "id": "oferta-del-dia:635490c7-bb79-4c73-76e4-08df4eef425a:1",
+          "address": "Calle Manuel Enrique 130, Palo Seco, PR 00949",
+          "latitude": 18.4604047,
+          "longitude": -66.1480271
         }
       ]
     }
