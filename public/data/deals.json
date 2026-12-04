@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-04T08:01:57.242Z",
+  "updatedAt": "2026-12-04T20:58:45.477Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_dipeawings13",
@@ -149,7 +149,7 @@
       "restaurant": "Xolo Taco Mexican Food - Condado",
       "offer": "$37 por “La Taquiza” que incluye: 10 Tacos a escoger la proteína entre: Pastor, carnitas, tinga de pollo o carne molida (puedes dividir tu orden entre dos sabores) + Acompañante de guacamole y chips + 2 Margaritas clásicas, refrescos o agua",
       "price": 37,
-      "discount": null,
+      "discount": 43,
       "image": "https://images.gustazos.com/storage/2026-11/6af60d182ea5c_6a8f12cf45fa2-68b0b9aba8499-dealpic-xolotaco-1-.jpg",
       "logo": "https://images.gustazos.com/storage/2024-09/66f2ed80f2237_logo-xolotaco-300x300.jpg",
       "url": "https://www.gustazos.com/deals/Restaurants_xolotaco5",
@@ -271,6 +271,31 @@
       ]
     },
     {
+      "id": "gustazos:Restaurants_bunnybubbletea3",
+      "source": "gustazos",
+      "restaurant": "Bunny Bubble Tea - Bayamón",
+      "offer": "$20 por 2 Platos principales a escoger entre: ‘Yakitori’ (2 pinchos de pollo o cerdo con un marinado taiwanese bañado en salsa guava bbq de la casa) servido con pan pita; ‘Shrimp Kimbap’ (rollos de arroz sazonado con aceite de sésame rellenos de zanahoria, espinaca, rábano coreano, zucchini y camarón tempura envueltos en premium Nori); Alitas coreanas a escoger entre nueve sabores; o 1 Arroz frito para compartir a escoger entre: ‘Bulgogi’, ‘Kimchi’ o ‘Sweet & Spicy Pork Belly y Kimchi’ + 2 Bubble Teas de 'Garden of Fruits' o Fizzy Pop",
+      "price": 20,
+      "discount": 52,
+      "image": "https://images.gustazos.com/storage/2026-12/6b10969a99356_6aa98d43751f8-6a5907a7b5d19-bunny01-dealpic.jpg",
+      "logo": "https://images.gustazos.com/storage/2026-07/6a59078f89fcb_bunny01-300x300.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_bunnybubbletea3",
+      "saleEndsAt": "2026-12-20T05:00:00.000Z",
+      "redemptionHours": [
+        "lunes a viernes de 11:00 a.m. a 9:00 p.m.",
+        "sábados y domingos de 12:00 p.m. a 9:00 p.m.",
+        "No es válido en días feriados."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_bunnybubbletea3:1",
+          "address": "302 Calle Pellín RodríguezSan Juan 00935PR",
+          "latitude": 18.44392,
+          "longitude": -66.04905
+        }
+      ]
+    },
+    {
       "id": "gustazos:Restaurants_Bodegar5",
       "source": "gustazos",
       "restaurant": "Bodegar - Condado",
@@ -361,6 +386,29 @@
       ]
     },
     {
+      "id": "gustazos:Restaurants_elgauchoreal10",
+      "source": "gustazos",
+      "restaurant": "El Gaucho Real Restaurant - Caguas",
+      "offer": "$15 por 6 Empanadas Argentinas horneadas a escoger entre: Boricua (carne, plátano maduro y mozzarella); Espinaca y queso; Pollo y queso; Lujanera (pepperoni, jamón, tocineta y mozzarella); Carne; Carne y queso; Guayaba y queso; Queso entre otras + 2 Lattes de 8oz",
+      "price": 15,
+      "discount": 50,
+      "image": "https://images.gustazos.com/storage/2026-11/6afddfe4b2e11_6acfb7c713733-6a0cb1173e65d-69a85659cb0c2-6854c2cea63bc-dealpic-gaucho1-1-.jpg",
+      "logo": "https://images.gustazos.com/storage/2025-06/6854b8a8d2f37_logo-template-300x300-34-.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_elgauchoreal10",
+      "saleEndsAt": "2026-12-20T05:00:00.000Z",
+      "redemptionHours": [
+        "miércoles a sábado de 8:00 a.m. a 5:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_elgauchoreal10:1",
+          "address": "Urbanización Mariolga, PR-32 (Ave. Luis Muñoz Marín) esquina, Calle 25Caguas 00725PR",
+          "latitude": 18.217444882744637,
+          "longitude": -66.03386238417112
+        }
+      ]
+    },
+    {
       "id": "gustazos:Restaurants_caribebargrill21",
       "source": "gustazos",
       "restaurant": "Caribe Bar & Grill - Bolera Caribe, Ponce",
@@ -394,7 +442,7 @@
       "image": "https://images.gustazos.com/storage/2026-11/6aff0159113cc_6a7b629d665fa-6a4c205d8f7d3-6a0cdee5da22e-69861eb1e15e2-67e57683a0f4a-6793f724398b6-kannellagustazos-27.jpg",
       "logo": "https://images.gustazos.com/storage/2025-01/6793f6ec6468f_logo-kannella-300x300.jpg",
       "url": "https://www.gustazos.com/deals/Restaurants_kannella17",
-      "saleEndsAt": "2026-12-06T04:00:00.000Z",
+      "saleEndsAt": "2026-12-20T04:00:00.000Z",
       "redemptionHours": [
         "Ave. Main Santa Rosa, Bayamón: lunes a sábado de 7:00 a.m. a 9:00 p.m. domingos de 9:00 a.m. a 9:00 p.m. Teléfono: (787) 373-0794",
         "Los Trailers, Bayamón: domingo a miércoles de 7:00 a.m. a 9:30 p.m. jueves a sábado de 7:00 a.m. a 10:30 p.m. Teléfono: (787) 614-8102",
@@ -459,7 +507,7 @@
       "image": "https://images.gustazos.com/storage/2026-11/6afdd069b6217_dealpic-thecatch5.jpg",
       "logo": "https://images.gustazos.com/storage/2022-07/62cc77a626c77_logo-the-catch-300x300.jpeg",
       "url": "https://www.gustazos.com/deals/Restaurants_thecatch10",
-      "saleEndsAt": "2026-12-05T04:00:00.000Z",
+      "saleEndsAt": "2026-12-16T04:00:00.000Z",
       "redemptionHours": [
         "miércoles y jueves de 3:00 p.m. a 9:00 p.m.",
         "viernes y sábados de 11:00 a.m. a 9:00 p.m."
@@ -594,11 +642,11 @@
       "restaurant": "Pokémoto Hawaiian Poké - Condado",
       "offer": "$9.99 por un 'Poke Bowl' de 24oz que incluye: Huevo, aguacate, pepino, maíz, cebolla, salsa pokemoto chojang, repollo, rábano, jengibre y bolita de arroz + 1 Botella de agua Dasani",
       "price": 9.99,
-      "discount": null,
+      "discount": 23,
       "image": "https://images.gustazos.com/storage/2026-11/6b00764b0d839_biodermal-clinic-2-.png",
       "logo": "https://images.gustazos.com/storage/2025-08/68b19c03c9c6b_pokemoto01-300x300.jpg",
       "url": "https://www.gustazos.com/deals/Restaurants_pokemoto9",
-      "saleEndsAt": "2026-12-19T05:00:00.000Z",
+      "saleEndsAt": "2026-12-19T04:00:00.000Z",
       "redemptionHours": [
         "lunes a domingo de 10:00 a.m. a 10:00 p.m."
       ],
@@ -714,7 +762,7 @@
       "image": "https://images.gustazos.com/storage/2026-11/6afddbf493825_layer-3-0001-plato-1-recomiendo-foto-principal-.jpg",
       "logo": "https://images.gustazos.com/storage/2026-07/6a6290f215d94_hacienda01-300x300.jpg",
       "url": "https://www.gustazos.com/deals/Restaurants_haciendalafe15",
-      "saleEndsAt": "2026-12-05T04:00:00.000Z",
+      "saleEndsAt": null,
       "redemptionHours": [
         "jueves y domingos de 11:00 a.m. a 10:00 p.m.",
         "viernes y sábados de 11:00 a.m. a 11:00 p.m."
@@ -855,7 +903,7 @@
       "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/2e1f6bf3-8829-4d2a-eefb-08df471453fc/5c354236.jpg",
       "logo": null,
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/2e1f6bf3-8829-4d2a-eefb-08df471453fc",
-      "saleEndsAt": "2026-12-13T03:59:00.000Z",
+      "saleEndsAt": "2026-12-16T03:59:00.000Z",
       "redemptionHours": [
         "Lunes a domingo de 11:00 a.m. a 9:00 p.m."
       ],
