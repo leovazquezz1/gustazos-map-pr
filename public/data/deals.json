@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-05T07:59:56.214Z",
+  "updatedAt": "2026-12-05T20:40:36.838Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_dipeawings13",
@@ -163,6 +163,52 @@
           "address": "1214 Ashford Avenue, CondadoSan Juan 00907PR",
           "latitude": 18.4555508,
           "longitude": -66.0734943
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_LunaRest1",
+      "source": "gustazos",
+      "restaurant": "Luna Restaurant - Juana Díaz",
+      "offer": "$65 por 2 Platos principales a escoger entre: Tomahawk acompañado de mofongo o arroz mamposteao; o Mar y Tierra, que incluye una combinación de langosta y corte de ribeye servido con mofongo + 2 Copas de sangría",
+      "price": 65,
+      "discount": 50,
+      "image": "https://images.gustazos.com/storage/2026-12/6b11a947d46a2_layer-3-0001-princpal.jpg",
+      "logo": "https://images.gustazos.com/storage/2026-12/6b11a9427f96b_luna-rest.png",
+      "url": "https://www.gustazos.com/deals/Restaurants_LunaRest1",
+      "saleEndsAt": "2026-12-22T04:00:00.000Z",
+      "redemptionHours": [
+        "martes a jueves de 11:00 a.m. a 8:00 p.m. viernes de 11:00 a.m. a 11:00 p.m. sábado de 12:00 p.m. a 11:00 p.m. domingos de 12:00 p.m. a 8:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_LunaRest1:1",
+          "address": "Bo. Lomas, Carr. 149Juana Díaz 00795PR",
+          "latitude": 18.061254,
+          "longitude": -66.5097109
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_LunaRest2",
+      "source": "gustazos",
+      "restaurant": "Luna Restaurant - Juana Díaz",
+      "offer": "$35 por 2 Platos principales a escoger entre: Mofongo relleno de una proteína a escoger entre pulpo, camarones, chicharrones, carne frita o mixto; Chillo frito acompañado de mofongo o arroz mamposteado; o Pechuga rellena acompañada de mofongo o arroz mamposteado + 2 Copas de sangría",
+      "price": 35,
+      "discount": 50,
+      "image": "https://images.gustazos.com/storage/2026-12/6b11ab5e8c287_layer-3-0000-princpal2.jpg",
+      "logo": "https://images.gustazos.com/storage/2026-12/6b11a9427f96b_luna-rest.png",
+      "url": "https://www.gustazos.com/deals/Restaurants_LunaRest2",
+      "saleEndsAt": "2026-12-22T04:00:00.000Z",
+      "redemptionHours": [
+        "martes a jueves de 11:00 a.m. a 8:00 p.m. viernes de 11:00 a.m. a 11:00 p.m. sábado de 12:00 p.m. a 11:00 p.m. domingos de 12:00 p.m. a 8:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_LunaRest2:1",
+          "address": "Bo. Lomas, Carr. 149Juana Díaz 00795PR",
+          "latitude": 18.061254,
+          "longitude": -66.5097109
         }
       ]
     },
