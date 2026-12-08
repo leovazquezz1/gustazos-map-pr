@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-08T02:16:33.462Z",
+  "updatedAt": "2026-12-08T18:44:51.951Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_xolotaco5",
@@ -371,6 +371,30 @@
       ]
     },
     {
+      "id": "gustazos:Restaurants_donespotrestaurant1",
+      "source": "gustazos",
+      "restaurant": "D'One Spot Restaurant - San Juan",
+      "offer": "$59 por Picadera para 4 personas, incluye: 1 Libra de Strip de Kan Kan + 1 Libra de Masitas de cerdo + 1 Libra de chicharrones de pollo + 1 Libra de Alitas + Papas fritas o tostones + 2 Copas de sangrías de la casa, Margarita tradicional en la roca o Mojito de la casa",
+      "price": 59,
+      "discount": 51,
+      "image": "https://images.gustazos.com/storage/2026-12/6b11cebdbddb6_layer-3-0005-foto-2-.jpg",
+      "logo": "https://images.gustazos.com/storage/2026-12/6b11ceb605840_done.png",
+      "url": "https://www.gustazos.com/deals/Restaurants_donespotrestaurant1",
+      "saleEndsAt": "2026-12-24T04:00:00.000Z",
+      "redemptionHours": [
+        "lunes a domingo de 12:00 p.m. a 8:00 p.m.",
+        "No válido en días feriados ni festivos."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_donespotrestaurant1:1",
+          "address": "Carr. 1, Km 19.2, Bo. TortugoSan Juan 00970PR",
+          "latitude": 18.34727413622303,
+          "longitude": -66.09251112816789
+        }
+      ]
+    },
+    {
       "id": "gustazos:Restaurants_laceiba18",
       "source": "gustazos",
       "restaurant": "La Ceiba Bar & Restaurant - Coamo",
@@ -674,29 +698,6 @@
       ]
     },
     {
-      "id": "oferta-del-dia:18eebf1b-e078-40d0-e952-08df44e005a8",
-      "source": "oferta-del-dia",
-      "restaurant": "La Catrina",
-      "offer": "Paga solo $20 y Disfruta un Certificado de $40 en Comida y Bebida a escoger libremente en Restaurante La Catrina, Luquillo",
-      "price": 20,
-      "discount": 50,
-      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/18eebf1b-e078-40d0-e952-08df44e005a8/19fbe6ec.jpg",
-      "logo": null,
-      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/18eebf1b-e078-40d0-e952-08df44e005a8",
-      "saleEndsAt": "2026-12-08T03:59:00.000Z",
-      "redemptionHours": [
-        "lunes a domingos de 11:00 a.m. a 11:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "oferta-del-dia:18eebf1b-e078-40d0-e952-08df44e005a8:1",
-          "address": "152 Fernandez Garcia, Luquillo, PR 00773",
-          "latitude": 18.3757351,
-          "longitude": -65.715152
-        }
-      ]
-    },
-    {
       "id": "oferta-del-dia:51d93c19-d064-4c04-89b6-08df46407cf5",
       "source": "oferta-del-dia",
       "restaurant": "Restaurante El Plátano Criollo, Carolina",
@@ -713,29 +714,6 @@
       "locations": [
         {
           "id": "oferta-del-dia:51d93c19-d064-4c04-89b6-08df46407cf5:1",
-          "address": "Avenida 65 de Infantería Km 7.2, Barrio San Anton , Carolina, PR 00985",
-          "latitude": 18.39558,
-          "longitude": -65.98312
-        }
-      ]
-    },
-    {
-      "id": "oferta-del-dia:0fa16a22-b228-4204-775f-08df466ab247",
-      "source": "oferta-del-dia",
-      "restaurant": "Restaurante El Plátano Criollo, Carolina",
-      "offer": "Rest. El Plátano Criollo: ¡Cualquier momento es bueno para comer rico! Paga $15 y Consume $30 en Menú abierto de comida y bebidas",
-      "price": 15,
-      "discount": 50,
-      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/0fa16a22-b228-4204-775f-08df466ab247/a58d71e5.jpg",
-      "logo": null,
-      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/0fa16a22-b228-4204-775f-08df466ab247",
-      "saleEndsAt": "2026-12-08T03:59:00.000Z",
-      "redemptionHours": [
-        "lunes a jueves de 11:00am a 10:00pm."
-      ],
-      "locations": [
-        {
-          "id": "oferta-del-dia:0fa16a22-b228-4204-775f-08df466ab247:1",
           "address": "Avenida 65 de Infantería Km 7.2, Barrio San Anton , Carolina, PR 00985",
           "latitude": 18.39558,
           "longitude": -65.98312
