@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-09T11:40:25.629Z",
+  "updatedAt": "2026-12-10T03:19:18.952Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_xolotaco5",
@@ -37,6 +37,29 @@
       ]
     },
     {
+      "id": "gustazos:Restaurants_LunaRest1",
+      "source": "gustazos",
+      "restaurant": "Luna Restaurant - Juana Díaz",
+      "offer": "$65 por 1 Plato para compartir a escoger entre: Tomahawk acompañado de mofongo o arroz mamposteao; o Mar y Tierra, que incluye una combinación de langosta y corte de ribeye, servido con mofongo + 2 Copas de sangría",
+      "price": 65,
+      "discount": 50,
+      "image": "https://images.gustazos.com/storage/2026-12/6b11a947d46a2_layer-3-0001-princpal.jpg",
+      "logo": "https://images.gustazos.com/storage/2026-12/6b11a9427f96b_luna-rest.png",
+      "url": "https://www.gustazos.com/deals/Restaurants_LunaRest1",
+      "saleEndsAt": "2026-12-22T04:00:00.000Z",
+      "redemptionHours": [
+        "martes a jueves de 11:00 a.m. a 8:00 p.m. viernes de 11:00 a.m. a 11:00 p.m. sábado de 12:00 p.m. a 11:00 p.m. domingos de 12:00 p.m. a 8:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_LunaRest1:1",
+          "address": "Bo. Lomas, Carr. 149Juana Díaz 00795PR",
+          "latitude": 18.061254,
+          "longitude": -66.5097109
+        }
+      ]
+    },
+    {
       "id": "gustazos:Restaurants_LunaRest2",
       "source": "gustazos",
       "restaurant": "Luna Restaurant - Juana Díaz",
@@ -56,6 +79,54 @@
           "address": "Bo. Lomas, Carr. 149Juana Díaz 00795PR",
           "latitude": 18.061254,
           "longitude": -66.5097109
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_panaderiavillapalmeras20",
+      "source": "gustazos",
+      "restaurant": "Panadería Artesanal Villa Palmeras - San Juan",
+      "offer": "$23 por 2 Platos principales a escoger entre: 'Playita Burger' en pan de mallorca; Pancakes o Tostadas francesas con frutas y Nutella®; 'El Guitarreño Sandwich' de 1/2 libra de pan; 'Villa Palmeras Sandwich' con pavo asado y pernil; 'Shanghai Steak Sandwich' de bistec encebollado; ’Providencia Sandwich' con pavo asado y chorizo cantimpalo; o 'Super Club Sandwich' (Ver todos los detalles en “La Experiencia”) + 2 Órdenes de papas fritas + 2 Cafés o Chocolates de 8oz",
+      "price": 23,
+      "discount": 42,
+      "image": "https://images.gustazos.com/storage/2026-12/6b11d363451cd_6a9b337bcc54e-6a57c4fab408b-6a3310c738744-69dff635e4262-69710e7886b45-693845cf3c0a9-dealpic-villa-palmeras.jpg",
+      "logo": "https://images.gustazos.com/storage/2022-08/63091ea610386_logo-villa-palmeras-300x300.jpeg",
+      "url": "https://www.gustazos.com/deals/Restaurants_panaderiavillapalmeras20",
+      "saleEndsAt": "2026-12-25T05:00:00.000Z",
+      "redemptionHours": [
+        "lunes a domingo de 9:00 a.m. a 1:30 p.m.",
+        "Se sugiere hacer reservación los sábados y domingos debido al alto volumen de visitas.",
+        "No es válido en días feriados (24, 25 y 31 de diciembre de 2026, ni el 1 y 6 de enero de 2027)"
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_panaderiavillapalmeras20:1",
+          "address": "302 Calle Pellín RodríguezSan Juan 00935PR",
+          "latitude": 18.44392,
+          "longitude": -66.04905
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_boccados1",
+      "source": "gustazos",
+      "restaurant": "Boccado's Divino - Río Piedras",
+      "offer": "$35 por 2 Platos principales a escoger entre: Pasta o Risotto de camarones, Mofongo relleno de carne frita o camarones, Filete de mero con arroz mamposteado o Lasaña + 2 Copas de sangría de la casa o margaritas",
+      "price": 35,
+      "discount": 51,
+      "image": "https://images.gustazos.com/storage/2026-12/6b17281781ee9_layer-31-0000-princ-bocado.jpg",
+      "logo": "https://images.gustazos.com/storage/2026-12/6b1727de2be48_bocado.png",
+      "url": "https://www.gustazos.com/deals/Restaurants_boccados1",
+      "saleEndsAt": "2026-12-25T04:00:00.000Z",
+      "redemptionHours": [
+        "lunes a domingo de 10:00 a.m. a 10:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_boccados1:1",
+          "address": "Urb Santa Rita 1012 Calle GonzalezSan Juan 00925PR",
+          "latitude": 18.4017175,
+          "longitude": -66.0545648
         }
       ]
     },
@@ -337,9 +408,9 @@
       "id": "gustazos:Restaurants_donespotrestaurant1",
       "source": "gustazos",
       "restaurant": "D'One Spot Restaurant - San Juan",
-      "offer": "$59 por Picadera para 4 personas, incluye: 1 Libra de Strip de Kan Kan + 1 Libra de Masitas de cerdo + 1 Libra de chicharrones de pollo + 1 Libra de Alitas + Papas fritas o tostones + 2 Copas de sangrías de la casa, Margarita tradicional en la roca o Mojito de la casa",
-      "price": 59,
-      "discount": 51,
+      "offer": "$49 por Picadera para 4 personas, incluye: 1 Libra de Strip de Kan Kan + 1 Libra de Masitas de cerdo + 1 Libra de chicharrones de pollo + 1 Libra de Alitas + Papas fritas o tostones + 4 Copas de sangría de la casa, Margarita tradicional en la roca o Mojito de la casa",
+      "price": 49,
+      "discount": 59,
       "image": "https://images.gustazos.com/storage/2026-12/6b11cebdbddb6_layer-3-0005-foto-2-.jpg",
       "logo": "https://images.gustazos.com/storage/2026-12/6b11ceb605840_done.png",
       "url": "https://www.gustazos.com/deals/Restaurants_donespotrestaurant1",
@@ -489,6 +560,29 @@
       "locations": [
         {
           "id": "gustazos:Restaurants_pokemoto9:1",
+          "address": "1503 Calle LoízaSan Juan 00911PR",
+          "latitude": 18.45216299762175,
+          "longitude": -66.06352175889555
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_pokemoto10",
+      "source": "gustazos",
+      "restaurant": "Pokémoto Hawaiian Poké - Condado",
+      "offer": "¡2x1 en Boba Tea! $5.99 por 2 'Boba Tea' de 16oz con variedad de sabores a escoger entre: Taro, Matcha, fresa, coco, Cappuccino, melón, mangó o Thai",
+      "price": null,
+      "discount": 50,
+      "image": "https://images.gustazos.com/storage/2026-12/6b1310a13eecb_layer-3-0003-lavender-taro-splash-advertisement-2.jpg",
+      "logo": "https://images.gustazos.com/storage/2025-08/68b19c03c9c6b_pokemoto01-300x300.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_pokemoto10",
+      "saleEndsAt": "2026-12-25T04:00:00.000Z",
+      "redemptionHours": [
+        "lunes a domingo de 10:00 a.m. a 10:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_pokemoto10:1",
           "address": "1503 Calle LoízaSan Juan 00911PR",
           "latitude": 18.45216299762175,
           "longitude": -66.06352175889555
@@ -724,8 +818,8 @@
         {
           "id": "oferta-del-dia:6772251a-b5ee-434e-eafc-08df4ef09d7a:1",
           "address": "968 Carre K.M 2.0, Las Coles, Río Grande, PR 00745",
-          "latitude": 18.3839299,
-          "longitude": -65.7702189
+          "latitude": 18.3851173,
+          "longitude": -65.7725889
         }
       ]
     },
