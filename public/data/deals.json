@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-10T03:19:18.952Z",
+  "updatedAt": "2026-12-10T23:04:16.063Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_xolotaco5",
@@ -104,6 +104,32 @@
           "address": "302 Calle Pellín RodríguezSan Juan 00935PR",
           "latitude": 18.44392,
           "longitude": -66.04905
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_Churraskito1",
+      "source": "gustazos",
+      "restaurant": "Churraskito's Restaurant & Birras Lab - San Juan",
+      "offer": "$49 por 2 Platos principales a escoger entre: Churrasco con chimichurri de la casa, Pechuga de pollo a la plancha o Salmón al ajillo o a la criolla + 1 Acompañante por plato a escoger entre: arroz mamposteao, mofongo, tostones de plátano o tostones de yuca + 2 Bebidas a escoger entre: Sangría de la casa, mojito, agua o refresco",
+      "price": 49,
+      "discount": 42,
+      "image": "https://images.gustazos.com/storage/2026-12/6b16f509a3139_layer-3-0000-image.jpg",
+      "logo": "https://images.gustazos.com/storage/2026-12/6b16f4fdac872_chu.png",
+      "url": "https://www.gustazos.com/deals/Restaurants_Churraskito1",
+      "saleEndsAt": "2026-12-26T04:00:00.000Z",
+      "redemptionHours": [
+        "lunes de 10:30 a.m. a 3:00 p.m.",
+        "martes a viernes de 10:30 a.m. a 6:30 p.m.",
+        "sábados y domingos de 12:00 p.m. a 6:30 p.m.",
+        "No es válido en días feriados."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_Churraskito1:1",
+          "address": "1009 Av. Jesús T. Piñero,San Juan 00920PR",
+          "latitude": 18.40729346429947,
+          "longitude": -66.07619961961335
         }
       ]
     },
@@ -462,7 +488,7 @@
       "image": "https://images.gustazos.com/storage/2026-11/6b07475e4cdcd_6a91e61484753-6a3d656cbe69a-dealpics-0000-principal-11-.jpg",
       "logo": "https://images.gustazos.com/storage/2026-05/6a0f74d30794d_lavanda01-300x300.jpg",
       "url": "https://www.gustazos.com/deals/Restaurants_LavandaCafe4",
-      "saleEndsAt": "2026-12-17T04:00:00.000Z",
+      "saleEndsAt": "2026-12-26T04:00:00.000Z",
       "redemptionHours": [
         "lunes, jueves y viernes de 8:00 a.m. a 2:00 p.m.",
         "sábados de 8:00 a.m. a 11:00 a.m."
@@ -473,50 +499,6 @@
           "address": "Carr. 113 Km. 12.4 Sector La RomanaQuebradillas 00678PR",
           "latitude": 18.45451,
           "longitude": -66.93355
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_LaLata12",
-      "source": "gustazos",
-      "restaurant": "La Lata - 4 Localidades",
-      "offer": "$24 por 2 Baby Pizzas pequeñas a escoger entre: Honey Pepperoni, Spicy Honey, La Jibara (carne molida, amarillos y salsa Alfredo), Primavera (pimiento, cebolla y tomate) o Carnivora (pollo, salchicha, chorizo y jamón); o $29 por 4 Baby Pizzas + Garlic Knots para compartir + 2 Mojitos de 12oz o 1 Padrino de Coca Cola para ambas opciones",
-      "price": 24,
-      "discount": 50,
-      "image": "https://images.gustazos.com/storage/2026-11/6aee2def51728_6aa872a67029c-6931cd95ba0a9-68cd98f5d4747-6862c6254e63c-680a6dc81a837-67cb548d3b140-dealpic-lalata.jpg",
-      "logo": "https://images.gustazos.com/storage/2025-03/67cb5409591a1_logo-template-300x300-21-.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_LaLata12",
-      "saleEndsAt": "2026-12-10T04:00:00.000Z",
-      "redemptionHours": [
-        "Bayamón: lunes a miércoles de 11:00 a.m. a 9:00 p.m. jueves de 11:00 a.m. a 10:00 p.m. viernes y sábados de 11:00 a.m. a 11:00 p.m. domingos de 12:00 p.m. a 10:00 p.m. Teléfono: (787) 786-8503",
-        "Río Piedras: lunes y martes de 11:00 a.m. a 10:00 p.m. miércoles a viernes de 11:00 a.m. a 11:30 p.m. sábados de 12:00 p.m. a 11:30 p.m. domingos de 1:00 p.m. a 9:00 p.m. Teléfono: (787) 922-7051",
-        "Trujillo Alto: lunes a miércoles de 11:00 a.m. a 10:00 p.m. jueves de 11:00 a.m. a 11:00 p.m. viernes de 11:00 a.m. a 12:00 a.m. sábados de 12:00 p.m. a 11:00 p.m. domingos de 1:00 p.m. a 10:00 p.m. Teléfono: (787) 673-5739",
-        "Barceloneta: domingo a miércoles de 11:00 a.m. a 10:00 p.m. jueves de 11:00 a.m. a 11:00 p.m. viernes y sábados de 11:00 a.m. a 1:00 a.m. Teléfono: (939) 421-1089"
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_LaLata12:1",
-          "address": "51 Av. Universidad,Río Piedras 00925PR",
-          "latitude": 18.40307042977047,
-          "longitude": -66.05355169325435
-        },
-        {
-          "id": "gustazos:Restaurants_LaLata12:2",
-          "address": "Plaza Matienzo Shopping Center, Carr. 8860 KM 1.5,Trujillo Alto 00976PR",
-          "latitude": 18.364928303238482,
-          "longitude": -65.9970024644197
-        },
-        {
-          "id": "gustazos:Restaurants_LaLata12:3",
-          "address": "30-3 Av. Main,Bayamón 00959PR",
-          "latitude": 18.388165321492906,
-          "longitude": -66.14171966855095
-        },
-        {
-          "id": "gustazos:Restaurants_LaLata12:4",
-          "address": "Carr. 681, Ave. Palmas Altasbarceloneta 00617PR",
-          "latitude": 18.454983946320592,
-          "longitude": -66.54085912238119
         }
       ]
     },
@@ -646,7 +628,7 @@
       "image": "https://images.gustazos.com/storage/2026-11/6aecfe734b06c_6a7f04daa7dbb-69bc3ee78e856-691605ba7ab44-dp-0001-maritimo-10-1-.jpg",
       "logo": "https://images.gustazos.com/storage/2025-11/691604053d51d_logo-template-300x300-5-.jpg",
       "url": "https://www.gustazos.com/deals/Restaurants_maritimorest8",
-      "saleEndsAt": "2026-12-11T04:00:00.000Z",
+      "saleEndsAt": "2026-12-26T04:00:00.000Z",
       "redemptionHours": [
         "jueves a domingo de 11:30 a.m. a 7:30 p.m."
       ],
@@ -703,31 +685,6 @@
           "address": "Complejo Deportivo, Carr. PR 111 Km. 18.7 Bo. BahomameySan Sebastián 00685PR",
           "latitude": 18.3455977,
           "longitude": -66.9942146
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_carnaval14",
-      "source": "gustazos",
-      "restaurant": "Carnaval Restaurant and Bar - Santa Isabel",
-      "offer": "$13.95 por Surtido Boricua para hasta 4 personas que incluye: Carne frita + Chicharrones de pollo + Bolitas de mofongo de la casa + Alitas empanadas + Bacalaítos + Sorullos de maíz, servidos con Mayoketchup, salsa marinara y salsa picante + 1 Bucket de 5 cervezas Medalla Regular, Medalla Ultra Light, 1 Jarra de refresco o 5 botellas de agua",
-      "price": 13.95,
-      "discount": null,
-      "image": "https://images.gustazos.com/storage/2026-11/6af1fc4fa87f0_6acf9001410ad-6a7b3de19458f-carnaval01-dealpic.jpg",
-      "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/96000/78708/d66f65de21eca44b31b3426363fe2f4d.gif",
-      "url": "https://www.gustazos.com/deals/Restaurants_carnaval14",
-      "saleEndsAt": "2026-12-10T04:00:00.000Z",
-      "redemptionHours": [
-        "jueves y viernes de 2:00 p.m. a 9:00 p.m.",
-        "sábados y domingos de 12:00 p.m. a 9:00 p.m.",
-        "Este Gustazo™ no es válido en días feriados ni festivos."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_carnaval14:1",
-          "address": "Carretera 153 km 10.7Santa Isabel 00957PR",
-          "latitude": 18.034665,
-          "longitude": -66.36228
         }
       ]
     },
@@ -818,8 +775,8 @@
         {
           "id": "oferta-del-dia:6772251a-b5ee-434e-eafc-08df4ef09d7a:1",
           "address": "968 Carre K.M 2.0, Las Coles, Río Grande, PR 00745",
-          "latitude": 18.3851173,
-          "longitude": -65.7725889
+          "latitude": 18.3839299,
+          "longitude": -65.7702189
         }
       ]
     },
