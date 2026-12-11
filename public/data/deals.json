@@ -11,31 +11,8 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-10T23:04:16.063Z",
+  "updatedAt": "2026-12-11T15:22:09.116Z",
   "deals": [
-    {
-      "id": "gustazos:Restaurants_xolotaco5",
-      "source": "gustazos",
-      "restaurant": "Xolo Taco Mexican Food - Condado",
-      "offer": "$37 por “La Taquiza” que incluye: 10 Tacos a escoger la proteína entre: Pastor, carnitas, tinga de pollo o carne molida (puedes dividir tu orden entre dos sabores) + Acompañante de guacamole y chips + 2 Margaritas clásicas, refrescos o agua",
-      "price": 37,
-      "discount": 43,
-      "image": "https://images.gustazos.com/storage/2026-11/6af60d182ea5c_6a8f12cf45fa2-68b0b9aba8499-dealpic-xolotaco-1-.jpg",
-      "logo": "https://images.gustazos.com/storage/2024-09/66f2ed80f2237_logo-xolotaco-300x300.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_xolotaco5",
-      "saleEndsAt": "2026-12-11T04:00:00.000Z",
-      "redemptionHours": [
-        "lunes a domingo de 12:00 p.m. a 10:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_xolotaco5:1",
-          "address": "1214 Ashford Avenue, CondadoSan Juan 00907PR",
-          "latitude": 18.4555508,
-          "longitude": -66.0734943
-        }
-      ]
-    },
     {
       "id": "gustazos:Restaurants_LunaRest1",
       "source": "gustazos",
@@ -157,6 +134,29 @@
       ]
     },
     {
+      "id": "gustazos:Restaurants_enfurecida39",
+      "source": "gustazos",
+      "restaurant": "La Vaca Enfurecida - Cabo Rojo y San Juan",
+      "offer": "$55 por 2 Platos principales a escoger entre: Ribeye o Porterhouse de 1 lb sobre una cama de aguacate con crema de cilantro, ajo y aguacate, o una jugosa pechuga de pollo en hierbas, especias y limón + Ensalada y 1 Acompañante por plato a escoger entre: Majado de viandas, arroz mamposteao, papas o tostones + 2 Mojitos o margaritas tradicionales, refrescos o aguas",
+      "price": 55,
+      "discount": 50,
+      "image": "https://images.gustazos.com/storage/2026-12/6b1b1790b23a1_4.png",
+      "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/128000/99805/33932d1487477dff823ca34e12b728a7.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_enfurecida39",
+      "saleEndsAt": "2026-12-27T05:00:00.000Z",
+      "redemptionHours": [
+        "lunes a domingos de 1:00 p.m. a 7:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_enfurecida39:1",
+          "address": "101 PR-101cabo rojo 00622PR",
+          "latitude": 18.024829472339018,
+          "longitude": -67.17312162002865
+        }
+      ]
+    },
+    {
       "id": "gustazos:Restaurants_enfurecida37",
       "source": "gustazos",
       "restaurant": "La Vaca Enfurecida - San Juan",
@@ -201,75 +201,6 @@
           "address": "302 Calle Pellín RodríguezSan Juan 00935PR",
           "latitude": 18.44392,
           "longitude": -66.04905
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_Bodegar5",
-      "source": "gustazos",
-      "restaurant": "Bodegar - Condado",
-      "offer": "$35 por 2 Pizzas pequeñas hechas en horno de piedra a escoger entre: Carbonara, Mi Novia Margarita, L'Hawaiana, o Spicy Honey Pepperoni + 4 Cervezas Michelob Ultra o Medalla",
-      "price": 35,
-      "discount": 33,
-      "image": "https://images.gustazos.com/storage/2026-11/6af37376277b0_6aad5f2e7ab7a-632cdad1d3d3b-dp-pizza-0001-7r300725-2.jpg",
-      "logo": "https://images.gustazos.com/storage/2022-09/632dbbaccd4aa_300x300-logo.png",
-      "url": "https://www.gustazos.com/deals/Restaurants_Bodegar5",
-      "saleEndsAt": "2026-12-11T04:00:00.000Z",
-      "redemptionHours": [
-        "jueves y viernes de 4:00 p.m. a 9:00 p.m.",
-        "sábados y domingos de 9:00 a.m. a 9:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_Bodegar5:1",
-          "address": "1210 Ashford Ave.San Juan 00907PR",
-          "latitude": 18.455704,
-          "longitude": -66.070957
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_Bodegar14",
-      "source": "gustazos",
-      "restaurant": "Bodegar - Condado",
-      "offer": "$35 por una Tapa de Charcutería para 2 personas + 2 Tragos de Moscow Mule o Copas de vino blanco o tinto + 10% de Descuento en actividades privadas de hasta 40 personas, tales como bodas, baby showers, gender reveal, entre otros",
-      "price": 35,
-      "discount": 39,
-      "image": "https://images.gustazos.com/storage/2026-11/6af3745dd044f_6aad648070c9f-dp-0008-foto-principal.jpg",
-      "logo": "https://images.gustazos.com/storage/2022-09/632dbbaccd4aa_300x300-logo.png",
-      "url": "https://www.gustazos.com/deals/Restaurants_Bodegar14",
-      "saleEndsAt": "2026-12-11T04:00:00.000Z",
-      "redemptionHours": [
-        "jueves y viernes de 4:00 p.m. a 9:00 p.m.",
-        "sábados y domingos de 9:00 a.m. a 9:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_Bodegar14:1",
-          "address": "1210 Ashford Ave.San Juan 00907PR",
-          "latitude": 18.455704,
-          "longitude": -66.070957
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_ElBeerGarden5",
-      "source": "gustazos",
-      "restaurant": "El Beer Garden & Pizza Rústica - Distrito de Convenciones, San Juan",
-      "offer": "$23 por 1 Pizza mediana de 8 pedazos hecha en horno de piedra para compartir a escoger entre: Pepperoni, Goat Cheese, Barbecue Chicken, Hawaiana, Margarita o Vegetarian + 2 Bebidas a escoger entre: Medalla, Magna, Michelob Ultra, refrescos o botellas de agua + 10% de Descuento en aperitivos y bebidas adicionales el día de su visita + 10% de Descuento en Actividades privadas en el salón del restaurante con capacidad de 200 personas",
-      "price": 23,
-      "discount": null,
-      "image": "https://images.gustazos.com/storage/2026-11/6af48a1b1c449_6a904013bd03a-68c3446cc5178-beergarden-dp-01.jpg",
-      "logo": "https://images.gustazos.com/storage/2025-04/680a8d09dc992_beer-garden3-300x300.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_ElBeerGarden5",
-      "saleEndsAt": "2026-12-11T04:00:00.000Z",
-      "redemptionHours": [],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_ElBeerGarden5:1",
-          "address": "Distrito de Convenciones San Juan 00907PR",
-          "latitude": 18.4540287,
-          "longitude": -66.0937053
         }
       ]
     },
@@ -455,30 +386,6 @@
       ]
     },
     {
-      "id": "gustazos:Restaurants_laceiba18",
-      "source": "gustazos",
-      "restaurant": "La Ceiba Bar & Restaurant - Coamo",
-      "offer": "$13.95 por Surtido Boricua para hasta 4 personas que incluye: Carne frita, Chicharrones de pollo, Bolitas de mofongo de la casa, Mozzarella Sticks, Bacalaítos y Sorullos de maíz + Servidos con Mayoketchup, salsa Marinara y salsa picante + 1 Bucket de 5 cervezas Medalla, 1 jarra de refresco o 5 botellas de agua",
-      "price": 13.95,
-      "discount": 50,
-      "image": "https://images.gustazos.com/storage/2026-11/6af38042a0906_6acfa1004bf22-6a73b060a3302-69e0f78ed3c04-ceiba01-dealpic.jpg",
-      "logo": "https://images.gustazos.com/storage/2021-02/601c386ccd4d8_logo-ceibabar1-300x300.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_laceiba18",
-      "saleEndsAt": "2026-12-11T04:00:00.000Z",
-      "redemptionHours": [
-        "lunes a sábado de 12:00 p.m. a 8:00 p.m.",
-        "No válido en días feriados ni festivos."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_laceiba18:1",
-          "address": "Carretera 153 Km 12.8 Coamo 00769PR",
-          "latitude": 18.0535607,
-          "longitude": -66.3684259
-        }
-      ]
-    },
-    {
       "id": "gustazos:Restaurants_LavandaCafe4",
       "source": "gustazos",
       "restaurant": "Lavanda Café - Quebradillas",
@@ -572,53 +479,6 @@
       ]
     },
     {
-      "id": "gustazos:Restaurants_dizucchero23",
-      "source": "gustazos",
-      "restaurant": "Di Zucchero - Condado",
-      "offer": "$35 por 2 Pizzas pequeñas hecha en horno de piedra para a escoger entre: Carbonara, Mi Novia Margarita, L'Hawaiana o Spicy Honey Pepperoni + 4 Cervezas Michelob Ultra o Medalla, refrescos o agua",
-      "price": 35,
-      "discount": 33,
-      "image": "https://images.gustazos.com/storage/2026-11/6af3a214ef52f_6ac8125043c13-dp-0002-foto-principal-3-.jpg",
-      "logo": "https://images.gustazos.com/storage/2024-09/66f1e7cd50be5_logo-template-300x300-2024-09-23t175224.109.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_dizucchero23",
-      "saleEndsAt": "2026-12-11T04:00:00.000Z",
-      "redemptionHours": [
-        "martes a jueves de 4:00 p.m. a 10:00 p.m.",
-        "viernes a lunes de 12:00 p.m. a 9:30 p.m"
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_dizucchero23:1",
-          "address": "Avenida Ashford 1210San Juan 00907PR",
-          "latitude": 18.455704,
-          "longitude": -66.070957
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_1950Condado11",
-      "source": "gustazos",
-      "restaurant": "1950 Condado",
-      "offer": "$39 por 2 Platos Principales a escoger entre: Churrasco de 10 oz con papas trufadas; Arroz “Estilo Campo”, que incluye arroz amarillo mezclado con habichuelas, plátanos maduros, churrasco, carne de cerdo, salchicha boricua, pollo y chorizo, servido con tostones; Pechuga de pollo a la parrilla, coronada con pico de gallo de tomates cherry, servida con arroz mamposteao y tostones; o Mofongo tradicional relleno de churrasco, servido con salsa criolla o al ajillo + 2 Mojitos clásicos o de sabores",
-      "price": 39,
-      "discount": 57,
-      "image": "https://images.gustazos.com/storage/2026-11/6af48669d2ea2_6ab2d898bafe1-double-click-smart-object-copy.png",
-      "logo": "https://images.gustazos.com/storage/2025-09/68c1ef24db5c3_195002-300x300.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_1950Condado11",
-      "saleEndsAt": "2026-12-11T04:00:00.000Z",
-      "redemptionHours": [
-        "lunes a domingo de 5:00 p.m. a 10:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_1950Condado11:1",
-          "address": "1210 Ave. AshfordSan Juan 00907PR",
-          "latitude": 18.4556336,
-          "longitude": -66.0734715
-        }
-      ]
-    },
-    {
       "id": "gustazos:Restaurants_maritimorest8",
       "source": "gustazos",
       "restaurant": "Marítimo Restaurant - Cabo Rojo",
@@ -638,29 +498,6 @@
           "address": "PR-103cabo rojo 00623PR",
           "latitude": 18.080390153809496,
           "longitude": -67.15027627869212
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_agavetequilagastrobar12",
-      "source": "gustazos",
-      "restaurant": "Agave Tequila Gastrobar - Caguas",
-      "offer": "$25 por 1 Orden de Nachos Desmadre que incluye: Carne molida, carnitas, pollo, pico de gallo, guacamole, queso mozzarella, queso cheddar y salsa de la casa + 2 Bebidas a escoger entre: Margaritas de la casa, refresco o agua",
-      "price": 25,
-      "discount": null,
-      "image": "https://images.gustazos.com/storage/2026-10/6ace762eae489_layer-3-0007-osc-0494.jpg",
-      "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/96000/78466/30d6157bf79bc00fad3e998caa754fd3.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_agavetequilagastrobar12",
-      "saleEndsAt": "2026-12-11T05:00:00.000Z",
-      "redemptionHours": [
-        "martes a domingo de 3:00 p.m. a 8:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_agavetequilagastrobar12:1",
-          "address": "Carretera PR 798 cementerio RdCaguas 00725PR",
-          "latitude": 18.2742523,
-          "longitude": -66.0404334
         }
       ]
     },
