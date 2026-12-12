@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-11T15:22:09.116Z",
+  "updatedAt": "2026-12-12T09:44:39.087Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_LunaRest1",
@@ -612,8 +612,8 @@
         {
           "id": "oferta-del-dia:6772251a-b5ee-434e-eafc-08df4ef09d7a:1",
           "address": "968 Carre K.M 2.0, Las Coles, Río Grande, PR 00745",
-          "latitude": 18.3839299,
-          "longitude": -65.7702189
+          "latitude": 18.3851173,
+          "longitude": -65.7725889
         }
       ]
     },
@@ -660,6 +660,29 @@
           "address": "Calle Manuel Enrique 130, Palo Seco, PR 00949",
           "latitude": 18.4604047,
           "longitude": -66.1480271
+        }
+      ]
+    },
+    {
+      "id": "oferta-del-dia:599b535d-f8ce-4ea1-ea8d-08df56c7f239",
+      "source": "oferta-del-dia",
+      "restaurant": "La Vaca Enfurecida",
+      "offer": "La Vaca Enfurecida, San Juan: 2 Platos principales a escoger + 1 Acompañante por plato + 2 bebidas a escoger por $59",
+      "price": 59,
+      "discount": 51,
+      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/599b535d-f8ce-4ea1-ea8d-08df56c7f239/1eb67077.jpg",
+      "logo": null,
+      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/599b535d-f8ce-4ea1-ea8d-08df56c7f239",
+      "saleEndsAt": "2026-12-27T03:59:00.000Z",
+      "redemptionHours": [
+        "lunes a jueves y domingos: 11:00 AM a 11:00 PM, viernes y sábados: 11:00 AM hasta las 2:00 AM (para los que estiran el fin de semana)."
+      ],
+      "locations": [
+        {
+          "id": "oferta-del-dia:599b535d-f8ce-4ea1-ea8d-08df56c7f239:1",
+          "address": "Paseo Covadonga #54, local 104 BLDG 104, San Juan, PR 00901",
+          "latitude": 18.4657995,
+          "longitude": -66.1074304
         }
       ]
     }
