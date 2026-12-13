@@ -11,8 +11,32 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-12T09:44:39.087Z",
+  "updatedAt": "2026-12-13T04:39:12.983Z",
   "deals": [
+    {
+      "id": "gustazos:Restaurants_oceanrestlounge3",
+      "source": "gustazos",
+      "restaurant": "Ocean Restaurant and Lounge - Caribe Hilton, San Juan",
+      "offer": "$59 por Paella para 2 personas de carnes: Chorizo parrillero, Pollo y Longaniza + 2 Copas de vino tinto, blanco de la casa o sangría + Croquetas de Manchego y Jamón Serrano + Precio preferencial de $3 por 2 horas de estacionamiento",
+      "price": 59,
+      "discount": 61,
+      "image": "https://images.gustazos.com/storage/2026-12/6b199ddc32652_6abbe4a404260-6.png",
+      "logo": "https://images.gustazos.com/storage/2026-09/6abbe45d29dfd_disen-o-sin-ti-tulo-35-.png",
+      "url": "https://www.gustazos.com/deals/Restaurants_oceanrestlounge3",
+      "saleEndsAt": "2026-12-28T05:00:00.000Z",
+      "redemptionHours": [
+        "lunes a domingos de 12:00 p.m. a 8:00 p.m.",
+        "No es válido en las siguientes fechas: 27 de diciembre de 2026 al 2 de enero de 2027."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_oceanrestlounge3:1",
+          "address": "(Caribe Hilton) 1 Calle San GerónimoSan Juan 00901PR",
+          "latitude": 18.4633907,
+          "longitude": -66.0881382
+        }
+      ]
+    },
     {
       "id": "gustazos:Restaurants_LunaRest1",
       "source": "gustazos",
@@ -526,29 +550,6 @@
       ]
     },
     {
-      "id": "oferta-del-dia:db03615e-25e2-4bd8-62ec-08df41c48d6f",
-      "source": "oferta-del-dia",
-      "restaurant": "Restaurante Puesta del Sol Inc.",
-      "offer": "Rest. Puesta del Sol: 🌅🌴¡Una experiencia gastronómica frente al Caribe! Disfruta 2 Platos Principales a escoger + 1 Acompañante + 2 Bebidas",
-      "price": 39,
-      "discount": 54,
-      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/db03615e-25e2-4bd8-62ec-08df41c48d6f/5a8a8a37.jpg",
-      "logo": null,
-      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/db03615e-25e2-4bd8-62ec-08df41c48d6f",
-      "saleEndsAt": "2026-12-13T03:59:00.000Z",
-      "redemptionHours": [
-        "Lunes a Domingo de 12:00 p.m. a 12:00 a.m."
-      ],
-      "locations": [
-        {
-          "id": "oferta-del-dia:db03615e-25e2-4bd8-62ec-08df41c48d6f:1",
-          "address": "Carr 102 km 13.8, Bo joyuda, Cabo Rojo, PR 00623",
-          "latitude": 18.1169478,
-          "longitude": -67.1833913
-        }
-      ]
-    },
-    {
       "id": "oferta-del-dia:2e1f6bf3-8829-4d2a-eefb-08df471453fc",
       "source": "oferta-del-dia",
       "restaurant": "La Fonda Gourmet",
@@ -572,29 +573,6 @@
       ]
     },
     {
-      "id": "oferta-del-dia:d6b2e340-177f-4dbd-0a56-08df497bace9",
-      "source": "oferta-del-dia",
-      "restaurant": "La Catrina",
-      "offer": "La Catrina, Luquillo: ¡Navidad con sabor mexicano! 2 Platos Principales a escoger + 2 Bebidas por $35.00",
-      "price": 35,
-      "discount": 50,
-      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/d6b2e340-177f-4dbd-0a56-08df497bace9/79783967.png",
-      "logo": null,
-      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/d6b2e340-177f-4dbd-0a56-08df497bace9",
-      "saleEndsAt": "2026-12-13T03:59:00.000Z",
-      "redemptionHours": [
-        "lunes a domingos, cerrado los miércoles de 11:00 a.m. a 11:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "oferta-del-dia:d6b2e340-177f-4dbd-0a56-08df497bace9:1",
-          "address": "152 Fernandez Garcia, Luquillo, PR 00773",
-          "latitude": 18.3757351,
-          "longitude": -65.715152
-        }
-      ]
-    },
-    {
       "id": "oferta-del-dia:6772251a-b5ee-434e-eafc-08df4ef09d7a",
       "source": "oferta-del-dia",
       "restaurant": "Richie’s Restaurant",
@@ -612,8 +590,8 @@
         {
           "id": "oferta-del-dia:6772251a-b5ee-434e-eafc-08df4ef09d7a:1",
           "address": "968 Carre K.M 2.0, Las Coles, Río Grande, PR 00745",
-          "latitude": 18.3851173,
-          "longitude": -65.7725889
+          "latitude": 18.3839299,
+          "longitude": -65.7702189
         }
       ]
     },
@@ -680,6 +658,29 @@
       "locations": [
         {
           "id": "oferta-del-dia:599b535d-f8ce-4ea1-ea8d-08df56c7f239:1",
+          "address": "Paseo Covadonga #54, local 104 BLDG 104, San Juan, PR 00901",
+          "latitude": 18.4657995,
+          "longitude": -66.1074304
+        }
+      ]
+    },
+    {
+      "id": "oferta-del-dia:5c258b68-6752-435f-f724-08df56297488",
+      "source": "oferta-del-dia",
+      "restaurant": "La Vaca Enfurecida",
+      "offer": "La Vaca Enfurecida, San Juan: 1 Corte de Carne Tomahawk de 2½ para compartir entre 2 + 2 Acompañantes + 2 Bebidas por $59",
+      "price": 59,
+      "discount": 51,
+      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/5c258b68-6752-435f-f724-08df56297488/e8dc08ea.png",
+      "logo": null,
+      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/5c258b68-6752-435f-f724-08df56297488",
+      "saleEndsAt": "2026-12-28T03:59:00.000Z",
+      "redemptionHours": [
+        "lunes a jueves y domingos: 11:00 AM a 11:00 PM, viernes y sábados: 11:00 AM hasta las 2:00 AM (para los que estiran el fin de semana)."
+      ],
+      "locations": [
+        {
+          "id": "oferta-del-dia:5c258b68-6752-435f-f724-08df56297488:1",
           "address": "Paseo Covadonga #54, local 104 BLDG 104, San Juan, PR 00901",
           "latitude": 18.4657995,
           "longitude": -66.1074304
