@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-14T14:28:25.318Z",
+  "updatedAt": "2026-12-15T14:08:26.877Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_oceanrestlounge3",
@@ -34,6 +34,54 @@
           "address": "(Caribe Hilton) 1 Calle San GerónimoSan Juan 00901PR",
           "latitude": 18.4633907,
           "longitude": -66.0881382
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_1579kitchen1",
+      "source": "gustazos",
+      "restaurant": "1579 Kitchen Bar - Coamo",
+      "offer": "$19 por Surtido familiar para 4 personas que incluye: Mini Bacalaítos + Mozzarella Sticks + Filetitos de Pollo + Tostones de Plátano + Croquetas de Maduro + 5 Bebidas a Escoger entre: Cervezas Medalla, Refrescos o Agua.",
+      "price": 19,
+      "discount": 53,
+      "image": "https://images.gustazos.com/storage/2026-12/6b1991139dfb2_1579-dp-0009-1579-gustazo-2.jpg",
+      "logo": "https://images.gustazos.com/storage/2026-12/6b199101c1e82_logo-300x300-3-.png",
+      "url": "https://www.gustazos.com/deals/Restaurants_1579kitchen1",
+      "saleEndsAt": "2026-12-26T04:00:00.000Z",
+      "redemptionHours": [
+        "jueves y sábados de 11:00 a.m. a 10:00 p.m.",
+        "domingos de 9:00 a.m. a 10:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_1579kitchen1:1",
+          "address": "Calle Jose Quinton #27Coamo 00769PR",
+          "latitude": 18.080308,
+          "longitude": -66.356942
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_1579kitchen2",
+      "source": "gustazos",
+      "restaurant": "1579 Kitchen Bar - Coamo",
+      "offer": "$25 por 2 Pizzas personales a escoger entre: Queso, pepperoni o vegetales (cebolla y pimientos) + 1 Botella de vino de la casa servida con 2 copas",
+      "price": 25,
+      "discount": 44,
+      "image": "https://images.gustazos.com/storage/2026-12/6b1990d0c3d70_1579-dp-0001-golden-pepperoni-pizza-feast-kitchen-bar.jpg",
+      "logo": "https://images.gustazos.com/storage/2026-12/6b1990bca40e1_logo-300x300-3-.png",
+      "url": "https://www.gustazos.com/deals/Restaurants_1579kitchen2",
+      "saleEndsAt": "2026-12-26T04:00:00.000Z",
+      "redemptionHours": [
+        "jueves y sábados de 11:00 a.m. a 10:00 p.m.",
+        "domingos de 9:00 a.m. a 10:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_1579kitchen2:1",
+          "address": "Calle Jose Quinton #27Coamo 00769PR",
+          "latitude": 18.080308,
+          "longitude": -66.356942
         }
       ]
     },
@@ -181,29 +229,6 @@
       ]
     },
     {
-      "id": "gustazos:Restaurants_enfurecida37",
-      "source": "gustazos",
-      "restaurant": "La Vaca Enfurecida - San Juan",
-      "offer": "$59 por 1 Tomahawk de 2 ½ libras para 2 personas con 1 ensalada de la casa + 2 Acompañantes a escoger entre: Majado de viandas, arroz mamposteao, tostones de pana o plátano, papas fritas o batatas fritas + 2 Bebidas a escoger entre: mojito tradicional, sangría, margarita, botella de agua o refresco",
-      "price": 59,
-      "discount": 51,
-      "image": "https://images.gustazos.com/storage/2026-10/6ac7f2d8b5408_6a10926bd1617-68fba1b77a65a-68a8c54b3b31d-dealpic-lavacaenfurecida8.jpg",
-      "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/128000/99805/33932d1487477dff823ca34e12b728a7.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_enfurecida37",
-      "saleEndsAt": "2026-12-15T05:00:00.000Z",
-      "redemptionHours": [
-        "lunes a domingo de 1:00 p.m. a 7:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_enfurecida37:1",
-          "address": "Calle del TrenSan Juan rojo 00901PR",
-          "latitude": 18.46533739772697,
-          "longitude": -66.10614260737334
-        }
-      ]
-    },
-    {
       "id": "gustazos:Restaurants_bunnybubbletea3",
       "source": "gustazos",
       "restaurant": "Bunny Bubble Tea - Bayamón",
@@ -225,6 +250,27 @@
           "address": "302 Calle Pellín RodríguezSan Juan 00935PR",
           "latitude": 18.44392,
           "longitude": -66.04905
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_ElBeerGarden5",
+      "source": "gustazos",
+      "restaurant": "El Beer Garden & Pizza Rústica - Distrito de Convenciones, San Juan",
+      "offer": "$23 por 1 Pizza mediana de 8 pedazos hecha en horno de piedra para compartir a escoger entre: Pepperoni, Goat Cheese, Barbecue Chicken, Hawaiana, Margarita o Vegetarian + 2 Bebidas a escoger entre: Medalla, Magna, Michelob Ultra, refrescos o botellas de agua + 10% de Descuento en aperitivos y bebidas adicionales el día de su visita + 10% de Descuento en Actividades privadas en el salón del restaurante con capacidad de 200 personas",
+      "price": 23,
+      "discount": null,
+      "image": "https://images.gustazos.com/storage/2026-11/6af48a1b1c449_6a904013bd03a-68c3446cc5178-beergarden-dp-01.jpg",
+      "logo": "https://images.gustazos.com/storage/2025-04/680a8d09dc992_beer-garden3-300x300.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_ElBeerGarden5",
+      "saleEndsAt": "2026-12-20T22:00:00.000Z",
+      "redemptionHours": [],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_ElBeerGarden5:1",
+          "address": "Distrito de Convenciones San Juan 00907PR",
+          "latitude": 18.4540287,
+          "longitude": -66.0937053
         }
       ]
     },
@@ -410,6 +456,30 @@
       ]
     },
     {
+      "id": "gustazos:Restaurants_laceiba18",
+      "source": "gustazos",
+      "restaurant": "La Ceiba Bar & Restaurant - Coamo",
+      "offer": "$13.95 por Surtido Boricua para hasta 4 personas que incluye: Carne frita, Chicharrones de pollo, Bolitas de mofongo de la casa, Mozzarella Sticks, Bacalaítos y Sorullos de maíz + Servidos con Mayoketchup, salsa Marinara y salsa picante + 1 Bucket de 5 cervezas Medalla, 1 jarra de refresco o 5 botellas de agua",
+      "price": 13.95,
+      "discount": 50,
+      "image": "https://images.gustazos.com/storage/2026-11/6af38042a0906_6acfa1004bf22-6a73b060a3302-69e0f78ed3c04-ceiba01-dealpic.jpg",
+      "logo": "https://images.gustazos.com/storage/2021-02/601c386ccd4d8_logo-ceibabar1-300x300.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_laceiba18",
+      "saleEndsAt": "2026-12-31T04:00:00.000Z",
+      "redemptionHours": [
+        "lunes a sábado de 12:00 p.m. a 8:00 p.m.",
+        "No válido en días feriados ni festivos."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_laceiba18:1",
+          "address": "Carretera 153 Km 12.8 Coamo 00769PR",
+          "latitude": 18.0535607,
+          "longitude": -66.3684259
+        }
+      ]
+    },
+    {
       "id": "gustazos:Restaurants_LavandaCafe4",
       "source": "gustazos",
       "restaurant": "Lavanda Café - Quebradillas",
@@ -430,29 +500,6 @@
           "address": "Carr. 113 Km. 12.4 Sector La RomanaQuebradillas 00678PR",
           "latitude": 18.45451,
           "longitude": -66.93355
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_PuestadelSol16",
-      "source": "gustazos",
-      "restaurant": "Restaurante Puesta del Sol - Cabo Rojo",
-      "offer": "$39 por 2 Platos principales a escoger entre: Filete de chillo, pechuga a la plancha, mero, salmón o pechuga a la parmesana + 1 Acompañante por plato a escoger entre: Tostones, papas trufadas, majado de viandas, arroz mamposteao, batata frita o yuca frita + 2 Bebidas a escoger entre: Sangría o mojitos de la casa + 1 Postre para compartir, a escoger entre flan de vainilla o flan de queso",
-      "price": 39,
-      "discount": 51,
-      "image": "https://images.gustazos.com/storage/2026-11/6aee243de7e5c_69ebe60366132-6978d567afe48-sol05-dealpic.jpg",
-      "logo": "https://images.gustazos.com/storage/2025-05/6823b40db0a82_logo-template-300x300-40-.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_PuestadelSol16",
-      "saleEndsAt": "2026-12-15T04:00:00.000Z",
-      "redemptionHours": [
-        "lunes a domingo de 12:00 p.m. a 12:00 a.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_PuestadelSol16:1",
-          "address": "Carr 102 Km 14.0 Joyudacabo rojo 00623PR",
-          "latitude": 18.1169478,
-          "longitude": -67.1833913
         }
       ]
     },
@@ -503,6 +550,53 @@
       ]
     },
     {
+      "id": "gustazos:Restaurants_dizucchero23",
+      "source": "gustazos",
+      "restaurant": "Di Zucchero - Condado",
+      "offer": "$35 por 2 Pizzas pequeñas hecha en horno de piedra para a escoger entre: Carbonara, Mi Novia Margarita, L'Hawaiana o Spicy Honey Pepperoni + 4 Cervezas Michelob Ultra o Medalla, refrescos o agua",
+      "price": 35,
+      "discount": 33,
+      "image": "https://images.gustazos.com/storage/2026-11/6af3a214ef52f_6ac8125043c13-dp-0002-foto-principal-3-.jpg",
+      "logo": "https://images.gustazos.com/storage/2024-09/66f1e7cd50be5_logo-template-300x300-2024-09-23t175224.109.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_dizucchero23",
+      "saleEndsAt": "2026-12-20T22:00:00.000Z",
+      "redemptionHours": [
+        "martes a jueves de 4:00 p.m. a 10:00 p.m.",
+        "viernes a lunes de 12:00 p.m. a 9:30 p.m"
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_dizucchero23:1",
+          "address": "Avenida Ashford 1210San Juan 00907PR",
+          "latitude": 18.455704,
+          "longitude": -66.070957
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_1950Condado11",
+      "source": "gustazos",
+      "restaurant": "1950 Condado",
+      "offer": "$39 por 2 Platos Principales a escoger entre: Churrasco de 10 oz con papas trufadas; Arroz “Estilo Campo”, que incluye arroz amarillo mezclado con habichuelas, plátanos maduros, churrasco, carne de cerdo, salchicha boricua, pollo y chorizo, servido con tostones; Pechuga de pollo a la parrilla, coronada con pico de gallo de tomates cherry, servida con arroz mamposteao y tostones; o Mofongo tradicional relleno de churrasco, servido con salsa criolla o al ajillo + 2 Mojitos clásicos o de sabores",
+      "price": 39,
+      "discount": 57,
+      "image": "https://images.gustazos.com/storage/2026-11/6af48669d2ea2_6ab2d898bafe1-double-click-smart-object-copy.png",
+      "logo": "https://images.gustazos.com/storage/2025-09/68c1ef24db5c3_195002-300x300.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_1950Condado11",
+      "saleEndsAt": "2026-12-20T21:00:00.000Z",
+      "redemptionHours": [
+        "lunes a domingo de 5:00 p.m. a 10:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_1950Condado11:1",
+          "address": "1210 Ave. AshfordSan Juan 00907PR",
+          "latitude": 18.4556336,
+          "longitude": -66.0734715
+        }
+      ]
+    },
+    {
       "id": "gustazos:Restaurants_maritimorest8",
       "source": "gustazos",
       "restaurant": "Marítimo Restaurant - Cabo Rojo",
@@ -522,6 +616,29 @@
           "address": "PR-103cabo rojo 00623PR",
           "latitude": 18.080390153809496,
           "longitude": -67.15027627869212
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_agavetequilagastrobar12",
+      "source": "gustazos",
+      "restaurant": "Agave Tequila Gastrobar - Caguas",
+      "offer": "$25 por 1 Orden de Nachos Desmadre que incluye: Carne molida, carnitas, pollo, pico de gallo, guacamole, queso mozzarella, queso cheddar y salsa de la casa + 2 Bebidas a escoger entre: Margaritas de la casa, refresco o agua",
+      "price": 25,
+      "discount": null,
+      "image": "https://images.gustazos.com/storage/2026-10/6ace762eae489_layer-3-0007-osc-0494.jpg",
+      "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/96000/78466/30d6157bf79bc00fad3e998caa754fd3.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_agavetequilagastrobar12",
+      "saleEndsAt": "2026-12-31T05:00:00.000Z",
+      "redemptionHours": [
+        "martes a domingo de 3:00 p.m. a 8:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_agavetequilagastrobar12:1",
+          "address": "Carretera PR 798 cementerio RdCaguas 00725PR",
+          "latitude": 18.2742523,
+          "longitude": -66.0404334
         }
       ]
     },
@@ -550,6 +667,31 @@
       ]
     },
     {
+      "id": "gustazos:Restaurants_carnaval14",
+      "source": "gustazos",
+      "restaurant": "Carnaval Restaurant and Bar - Santa Isabel",
+      "offer": "$13.95 por Surtido Boricua para hasta 4 personas que incluye: Carne frita + Chicharrones de pollo + Bolitas de mofongo de la casa + Alitas empanadas + Bacalaítos + Sorullos de maíz, servidos con Mayoketchup, salsa marinara y salsa picante + 1 Bucket de 5 cervezas Medalla Regular, Medalla Ultra Light, 1 Jarra de refresco o 5 botellas de agua",
+      "price": 13.95,
+      "discount": null,
+      "image": "https://images.gustazos.com/storage/2026-11/6af1fc4fa87f0_6acf9001410ad-6a7b3de19458f-carnaval01-dealpic.jpg",
+      "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/96000/78708/d66f65de21eca44b31b3426363fe2f4d.gif",
+      "url": "https://www.gustazos.com/deals/Restaurants_carnaval14",
+      "saleEndsAt": "2026-12-31T04:00:00.000Z",
+      "redemptionHours": [
+        "jueves y viernes de 2:00 p.m. a 9:00 p.m.",
+        "sábados y domingos de 12:00 p.m. a 9:00 p.m.",
+        "Este Gustazo™ no es válido en días feriados ni festivos."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_carnaval14:1",
+          "address": "Carretera 153 km 10.7Santa Isabel 00957PR",
+          "latitude": 18.034665,
+          "longitude": -66.36228
+        }
+      ]
+    },
+    {
       "id": "oferta-del-dia:2e1f6bf3-8829-4d2a-eefb-08df471453fc",
       "source": "oferta-del-dia",
       "restaurant": "La Fonda Gourmet",
@@ -559,7 +701,7 @@
       "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/2e1f6bf3-8829-4d2a-eefb-08df471453fc/5c354236.jpg",
       "logo": null,
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/2e1f6bf3-8829-4d2a-eefb-08df471453fc",
-      "saleEndsAt": "2026-12-16T03:59:00.000Z",
+      "saleEndsAt": "2027-01-01T03:59:00.000Z",
       "redemptionHours": [
         "Lunes a domingo de 11:00 a.m. a 9:00 p.m."
       ],
@@ -590,8 +732,8 @@
         {
           "id": "oferta-del-dia:6772251a-b5ee-434e-eafc-08df4ef09d7a:1",
           "address": "968 Carre K.M 2.0, Las Coles, Río Grande, PR 00745",
-          "latitude": 18.3839299,
-          "longitude": -65.7702189
+          "latitude": 18.3851173,
+          "longitude": -65.7725889
         }
       ]
     },
@@ -684,6 +826,53 @@
           "address": "Paseo Covadonga #54, local 104 BLDG 104, San Juan, PR 00901",
           "latitude": 18.4657995,
           "longitude": -66.1074304
+        }
+      ]
+    },
+    {
+      "id": "oferta-del-dia:e418e22a-b9d7-4076-83f1-08df59fa3acd",
+      "source": "oferta-del-dia",
+      "restaurant": "El Rancho Original, Guavate",
+      "offer": "¡Tu mesa navideña lista con un clic! Cena de Noche Buena para (10) personas: Arroz + Lechón + Ensalada de Coditos y 1 Padrino por $125 @ El Rancho Original",
+      "price": 125,
+      "discount": null,
+      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/e418e22a-b9d7-4076-83f1-08df59fa3acd/452dcf40.jpg",
+      "logo": null,
+      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/e418e22a-b9d7-4076-83f1-08df59fa3acd",
+      "saleEndsAt": "2026-12-24T03:59:00.000Z",
+      "redemptionHours": [
+        "jueves, 24 de diciembre de 2024 antes de las 2:00 p.m.",
+        "jueves, 24 de diciembre de 2026 antes de las 2:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "oferta-del-dia:e418e22a-b9d7-4076-83f1-08df59fa3acd:1",
+          "address": "Barrio Guavate Carr. 184 KM 27.5, Cayey, PR 00736",
+          "latitude": 18.128761,
+          "longitude": -66.0726177
+        }
+      ]
+    },
+    {
+      "id": "oferta-del-dia:0b595578-495d-411a-63e5-08df560d7289",
+      "source": "oferta-del-dia",
+      "restaurant": "Restaurante El Plátano Criollo, Carolina",
+      "offer": "Rest. El Plátano Criollo: El antojo criollo que estabas esperando🔥(2) Mofongos rellenos a escoger + (2) Sopas de plátano por $27",
+      "price": 27,
+      "discount": 55,
+      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/0b595578-495d-411a-63e5-08df560d7289/a58d71e5.jpg",
+      "logo": null,
+      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/0b595578-495d-411a-63e5-08df560d7289",
+      "saleEndsAt": "2027-01-01T03:59:00.000Z",
+      "redemptionHours": [
+        "lunes a jueves de 11:00am a 10:00pm."
+      ],
+      "locations": [
+        {
+          "id": "oferta-del-dia:0b595578-495d-411a-63e5-08df560d7289:1",
+          "address": "Avenida 65 de Infantería Km 7.2, Barrio San Anton , Carolina, PR 00985",
+          "latitude": 18.39558,
+          "longitude": -65.98312
         }
       ]
     }
