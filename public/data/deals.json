@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-16T08:41:51.862Z",
+  "updatedAt": "2026-12-16T21:13:09.258Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_oceanrestlounge3",
@@ -34,6 +34,30 @@
           "address": "(Caribe Hilton) 1 Calle San GerónimoSan Juan 00901PR",
           "latitude": 18.4633907,
           "longitude": -66.0881382
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_RanchoOriginal6",
+      "source": "gustazos",
+      "restaurant": "El Rancho Original - Guavate, Cayey",
+      "offer": "$120 por Banquete familiar de NAVIDAD para 10 personas, que incluye: Lechón + Arroz con gandules + Ensalada de coditos + 1 Padrino",
+      "price": 120,
+      "discount": 47,
+      "image": "https://images.gustazos.com/storage/2026-12/6b20650d7399a_69335666efd6d-dealpic-rancho03.jpg",
+      "logo": "https://images.gustazos.com/storage/2024-12/6761dfdb2be8a_rancho01-300x300.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_RanchoOriginal6",
+      "saleEndsAt": "2026-12-22T04:00:00.000Z",
+      "redemptionHours": [
+        "lunes a domingo de 7:00 a.m. a 6:00 p.m.",
+        "miércoles, 24 de diciembre de 2026 de 7:00 a.m. a 2:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_RanchoOriginal6:1",
+          "address": "km 27.5, Carr. 184,Cayey 00736PR",
+          "latitude": 18.129975690893534,
+          "longitude": -66.07069260104481
         }
       ]
     },
@@ -193,7 +217,7 @@
       "redemptionHours": [
         "lunes de 10:30 a.m. a 3:00 p.m.",
         "martes a viernes de 10:30 a.m. a 6:30 p.m.",
-        "sábados y domingos de 12:00 p.m. a 6:30 p.m.",
+        "sábados de 12:00 p.m. a 6:30 p.m.",
         "No es válido en días feriados."
       ],
       "locations": [
@@ -391,7 +415,7 @@
       "restaurant": "El Beer Garden & Pizza Rústica - Distrito de Convenciones, San Juan",
       "offer": "$23 por 1 Pizza mediana de 8 pedazos hecha en horno de piedra para compartir a escoger entre: Pepperoni, Goat Cheese, Barbecue Chicken, Hawaiana, Margarita o Vegetarian + 2 Bebidas a escoger entre: Medalla, Magna, Michelob Ultra, refrescos o botellas de agua + 10% de Descuento en aperitivos y bebidas adicionales el día de su visita + 10% de Descuento en Actividades privadas en el salón del restaurante con capacidad de 200 personas",
       "price": 23,
-      "discount": null,
+      "discount": 32,
       "image": "https://images.gustazos.com/storage/2026-11/6af48a1b1c449_6a904013bd03a-68c3446cc5178-beergarden-dp-01.jpg",
       "logo": "https://images.gustazos.com/storage/2025-04/680a8d09dc992_beer-garden3-300x300.jpg",
       "url": "https://www.gustazos.com/deals/Restaurants_ElBeerGarden5",
@@ -804,7 +828,7 @@
       "restaurant": "Carnaval Restaurant and Bar - Santa Isabel",
       "offer": "$13.95 por Surtido Boricua para hasta 4 personas que incluye: Carne frita + Chicharrones de pollo + Bolitas de mofongo de la casa + Alitas empanadas + Bacalaítos + Sorullos de maíz, servidos con Mayoketchup, salsa marinara y salsa picante + 1 Bucket de 5 cervezas Medalla Regular, Medalla Ultra Light, 1 Jarra de refresco o 5 botellas de agua",
       "price": 13.95,
-      "discount": null,
+      "discount": 50,
       "image": "https://images.gustazos.com/storage/2026-11/6af1fc4fa87f0_6acf9001410ad-6a7b3de19458f-carnaval01-dealpic.jpg",
       "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/96000/78708/d66f65de21eca44b31b3426363fe2f4d.gif",
       "url": "https://www.gustazos.com/deals/Restaurants_carnaval14",
