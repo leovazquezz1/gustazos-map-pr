@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-16T21:13:09.258Z",
+  "updatedAt": "2026-12-17T06:05:30.584Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_oceanrestlounge3",
@@ -129,6 +129,31 @@
           "address": "1214 Ashford Avenue, CondadoSan Juan 00907PR",
           "latitude": 18.4555508,
           "longitude": -66.0734943
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_DeAki12",
+      "source": "gustazos",
+      "restaurant": "De Akí Cocina Borinqueña - Trujillo Alto",
+      "offer": "$18 por 2 'Mamposteaos De Akí' rellenos a escoger entre: Carne frita, pollo o camarones + 2 Refrescos o aguas + Añade 1 Orden de tostones de pana o plátano por $3",
+      "price": 18,
+      "discount": 51,
+      "image": "https://images.gustazos.com/storage/2026-12/6b21adae4bc6a_6a2af5c18544a-69f07e88101f3-69c59b9cb2f9f-deaki04-dealpic.jpg",
+      "logo": "https://images.gustazos.com/storage/2025-03/67d36530cc79e_logo-template-300x300-23-.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_DeAki12",
+      "saleEndsAt": "2027-01-02T04:00:00.000Z",
+      "redemptionHours": [
+        "miércoles y jueves de 4:00 p.m. a 9:00 p.m.",
+        "viernes y sábados de 12:00 p.m. a 10:00 p.m.",
+        "domingos de 12:00 p.m. a 8:30 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_DeAki12:1",
+          "address": "PR-181 (Km 63.3), Placita San MiguelTrujillo Alto 00976PR",
+          "latitude": 18.366917382522082,
+          "longitude": -66.00955277335974
         }
       ]
     },
@@ -1075,6 +1100,29 @@
           "address": "Paseo Covadonga #54, local 104 BLDG 104, San Juan, PR 00901",
           "latitude": 18.4657995,
           "longitude": -66.1074304
+        }
+      ]
+    },
+    {
+      "id": "oferta-del-dia:2b366fb2-db5e-4f24-a575-08df5abcc837",
+      "source": "oferta-del-dia",
+      "restaurant": "Lechoncito's Restaurant",
+      "offer": "¡Auténtico sabor puertorriqueño! Disfruta de 1 Aperitivo + 2 Mofongos Rellenos + 2 Bebidas + Postre",
+      "price": 29.65,
+      "discount": 39,
+      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/2b366fb2-db5e-4f24-a575-08df5abcc837/a85a5f8a.jpg",
+      "logo": null,
+      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/2b366fb2-db5e-4f24-a575-08df5abcc837",
+      "saleEndsAt": "2027-01-01T03:59:00.000Z",
+      "redemptionHours": [
+        "Lunes a domingo de 8:30 a.m. a 10:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "oferta-del-dia:2b366fb2-db5e-4f24-a575-08df5abcc837:1",
+          "address": "1108 Ave 65 de Infantería, BLDG 1108, San Juan, PR 00924",
+          "latitude": 18.3968502,
+          "longitude": -66.0050572
         }
       ]
     }
