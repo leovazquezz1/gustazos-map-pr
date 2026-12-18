@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-18T12:59:22.296Z",
+  "updatedAt": "2026-12-18T22:10:19.767Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_oceanrestlounge3",
@@ -142,7 +142,7 @@
       "image": "https://images.gustazos.com/storage/2026-11/6aff0159113cc_6a7b629d665fa-6a4c205d8f7d3-6a0cdee5da22e-69861eb1e15e2-67e57683a0f4a-6793f724398b6-kannellagustazos-27.jpg",
       "logo": "https://images.gustazos.com/storage/2025-01/6793f6ec6468f_logo-kannella-300x300.jpg",
       "url": "https://www.gustazos.com/deals/Restaurants_kannella17",
-      "saleEndsAt": "2026-12-20T04:00:00.000Z",
+      "saleEndsAt": "2027-01-03T04:00:00.000Z",
       "redemptionHours": [
         "Ave. Main Santa Rosa, Bayamón: lunes a sábado de 7:00 a.m. a 9:00 p.m. domingos de 9:00 a.m. a 9:00 p.m. Teléfono: (787) 373-0794",
         "Los Trailers, Bayamón: domingo a miércoles de 7:00 a.m. a 9:30 p.m. jueves a sábado de 7:00 a.m. a 10:30 p.m. Teléfono: (787) 614-8102",
@@ -256,7 +256,7 @@
       "image": "https://images.gustazos.com/storage/2026-12/6b11a947d46a2_layer-3-0001-princpal.jpg",
       "logo": "https://images.gustazos.com/storage/2026-12/6b11a9427f96b_luna-rest.png",
       "url": "https://www.gustazos.com/deals/Restaurants_LunaRest1",
-      "saleEndsAt": "2026-12-22T04:00:00.000Z",
+      "saleEndsAt": "2027-01-05T04:00:00.000Z",
       "redemptionHours": [
         "martes a jueves de 11:00 a.m. a 8:00 p.m. viernes de 11:00 a.m. a 11:00 p.m. sábado de 12:00 p.m. a 11:00 p.m. domingos de 12:00 p.m. a 8:00 p.m."
       ],
@@ -279,7 +279,7 @@
       "image": "https://images.gustazos.com/storage/2026-12/6b11ab5e8c287_layer-3-0000-princpal2.jpg",
       "logo": "https://images.gustazos.com/storage/2026-12/6b11a9427f96b_luna-rest.png",
       "url": "https://www.gustazos.com/deals/Restaurants_LunaRest2",
-      "saleEndsAt": "2026-12-22T04:00:00.000Z",
+      "saleEndsAt": "2027-01-05T04:00:00.000Z",
       "redemptionHours": [
         "martes a jueves de 11:00 a.m. a 8:00 p.m. viernes de 11:00 a.m. a 11:00 p.m. sábado de 12:00 p.m. a 11:00 p.m. domingos de 12:00 p.m. a 8:00 p.m."
       ],
@@ -621,6 +621,30 @@
       ]
     },
     {
+      "id": "gustazos:Restaurants_caribebargrill21",
+      "source": "gustazos",
+      "restaurant": "Caribe Bar & Grill - Bolera Caribe, Ponce",
+      "offer": "$25 por 2 Platos principales a escoger entre: Filete de dorado, Pechuga al grill, Carne frita o Chuletas + Ensalada y 1 acompañante por plato a escoger entre: Arroz blanco y habichuelas, tostones regulares o de yuca, arroz del día, amarillos, vegetales, batatas o papas fritas + 1 Flan de vainilla o queso para compartir + 2 Bebidas a escoger entre: Cervezas Medalla, refrescos o agua",
+      "price": 25,
+      "discount": 46,
+      "image": "https://images.gustazos.com/storage/2026-11/6b07357670629_6a6131816285c-6a31567b6d86a-69fe1f5128304-69c5635be4842-699de85a0073d-695e847ed0b42-dealpic-caribe.jpg",
+      "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/128000/99762/67bc1c3b5bead74d97c94a7df87c8f60.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_caribebargrill21",
+      "saleEndsAt": null,
+      "redemptionHours": [
+        "lunes a viernes de 11:00 a.m. a 7:00 p.m.",
+        "sábados y domingos de 12:00 p.m. a 7:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_caribebargrill21:1",
+          "address": "2004 Carr. #506, Coto Laurel, Autopista Luis A. Ferré, Salida 95Ponce 00780PR",
+          "latitude": 18.044729724659735,
+          "longitude": -66.5517471342997
+        }
+      ]
+    },
+    {
       "id": "gustazos:Restaurants_donespotrestaurant1",
       "source": "gustazos",
       "restaurant": "D'One Spot Restaurant - San Juan",
@@ -654,7 +678,7 @@
       "image": "https://images.gustazos.com/storage/2026-11/6af38042a0906_6acfa1004bf22-6a73b060a3302-69e0f78ed3c04-ceiba01-dealpic.jpg",
       "logo": "https://images.gustazos.com/storage/2021-02/601c386ccd4d8_logo-ceibabar1-300x300.jpg",
       "url": "https://www.gustazos.com/deals/Restaurants_laceiba18",
-      "saleEndsAt": "2026-12-31T04:00:00.000Z",
+      "saleEndsAt": null,
       "redemptionHours": [
         "lunes a sábado de 12:00 p.m. a 8:00 p.m.",
         "No válido en días feriados ni festivos."
@@ -818,7 +842,7 @@
       "image": "https://images.gustazos.com/storage/2026-10/6ace762eae489_layer-3-0007-osc-0494.jpg",
       "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/96000/78466/30d6157bf79bc00fad3e998caa754fd3.jpg",
       "url": "https://www.gustazos.com/deals/Restaurants_agavetequilagastrobar12",
-      "saleEndsAt": "2026-12-31T05:00:00.000Z",
+      "saleEndsAt": null,
       "redemptionHours": [
         "martes a domingo de 3:00 p.m. a 8:00 p.m."
       ],
@@ -865,7 +889,7 @@
       "image": "https://images.gustazos.com/storage/2026-11/6af1fc4fa87f0_6acf9001410ad-6a7b3de19458f-carnaval01-dealpic.jpg",
       "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/96000/78708/d66f65de21eca44b31b3426363fe2f4d.gif",
       "url": "https://www.gustazos.com/deals/Restaurants_carnaval14",
-      "saleEndsAt": "2026-12-31T04:00:00.000Z",
+      "saleEndsAt": null,
       "redemptionHours": [
         "jueves y viernes de 2:00 p.m. a 9:00 p.m.",
         "sábados y domingos de 12:00 p.m. a 9:00 p.m.",
