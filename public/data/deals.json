@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-17T22:14:12.657Z",
+  "updatedAt": "2026-12-18T05:35:56.677Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_oceanrestlounge3",
@@ -451,6 +451,38 @@
       ]
     },
     {
+      "id": "gustazos:Restaurants_NachoLibre12",
+      "source": "gustazos",
+      "restaurant": "Nacho Libre Mexican Cantina - 2 Localidades",
+      "offer": "$35 por 6 Quesabirrias de carne de res + 2 Margaritas a escoger entre: Tradicional, coco, parcha o melón",
+      "price": 35,
+      "discount": 50,
+      "image": "https://images.gustazos.com/storage/2026-12/6b22abe1541f5_6af5d42924752-dp-0000-photo-26-.jpg",
+      "logo": "https://images.gustazos.com/storage/2025-05/682c9354d3b3d_logo-template-300x300-42-.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_NachoLibre12",
+      "saleEndsAt": "2027-01-03T04:00:00.000Z",
+      "redemptionHours": [
+        "lunes a jueves de 11:00 a.m. a 10:00 p.m.",
+        "viernes de 11:00 a.m. a 11:00 p.m.",
+        "sábados de 12:00 p.m. a 11:00 p.m.",
+        "domingos de 1:00 p.m. a 10:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_NachoLibre12:1",
+          "address": "155 Calle O’Neill, San Juan 00918PR",
+          "latitude": 18.423108160191738,
+          "longitude": -66.06156574410892
+        },
+        {
+          "id": "gustazos:Restaurants_NachoLibre12:2",
+          "address": "Calle José Celso Barbosa Esquina BetancesBayamón 00959PR",
+          "latitude": 18.400123547553317,
+          "longitude": -66.15478234153464
+        }
+      ]
+    },
+    {
       "id": "gustazos:Restaurants_bunnybubbletea3",
       "source": "gustazos",
       "restaurant": "Bunny Bubble Tea - Bayamón",
@@ -585,30 +617,6 @@
           "address": "Urbanización Mariolga, PR-32 (Ave. Luis Muñoz Marín) esquina, Calle 25Caguas 00725PR",
           "latitude": 18.217444882744637,
           "longitude": -66.03386238417112
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_caribebargrill21",
-      "source": "gustazos",
-      "restaurant": "Caribe Bar & Grill - Bolera Caribe, Ponce",
-      "offer": "$25 por 2 Platos principales a escoger entre: Filete de dorado, Pechuga al grill, Carne frita o Chuletas + Ensalada y 1 acompañante por plato a escoger entre: Arroz blanco y habichuelas, tostones regulares o de yuca, arroz del día, amarillos, vegetales, batatas o papas fritas + 1 Flan de vainilla o queso para compartir + 2 Bebidas a escoger entre: Cervezas Medalla, refrescos o agua",
-      "price": 25,
-      "discount": 46,
-      "image": "https://images.gustazos.com/storage/2026-11/6b07357670629_6a6131816285c-6a31567b6d86a-69fe1f5128304-69c5635be4842-699de85a0073d-695e847ed0b42-dealpic-caribe.jpg",
-      "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/128000/99762/67bc1c3b5bead74d97c94a7df87c8f60.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_caribebargrill21",
-      "saleEndsAt": "2026-12-18T04:00:00.000Z",
-      "redemptionHours": [
-        "lunes a viernes de 11:00 a.m. a 7:00 p.m.",
-        "sábados y domingos de 12:00 p.m. a 7:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_caribebargrill21:1",
-          "address": "2004 Carr. #506, Coto Laurel, Autopista Luis A. Ferré, Salida 95Ponce 00780PR",
-          "latitude": 18.044729724659735,
-          "longitude": -66.5517471342997
         }
       ]
     },
@@ -1123,6 +1131,29 @@
           "address": "1108 Ave 65 de Infantería, BLDG 1108, San Juan, PR 00924",
           "latitude": 18.3968502,
           "longitude": -66.0050572
+        }
+      ]
+    },
+    {
+      "id": "oferta-del-dia:c6b60d09-1333-4887-a574-08df5abcc837",
+      "source": "oferta-del-dia",
+      "restaurant": "La Vaca Enfurecida",
+      "offer": "La Vaca Enfurecida, San Juan: 2 Platos principales a escoger + 1 Acompañante por plato + 2 bebidas a escoger por $49",
+      "price": 49,
+      "discount": 46,
+      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/c6b60d09-1333-4887-a574-08df5abcc837/55be143b.jpg",
+      "logo": null,
+      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/c6b60d09-1333-4887-a574-08df5abcc837",
+      "saleEndsAt": "2027-01-02T03:59:00.000Z",
+      "redemptionHours": [
+        "lunes a jueves y domingos: 11:00 AM a 11:00 PM, viernes y sábados: 11:00 AM hasta las 2:00 AM (para los que estiran el fin de semana)."
+      ],
+      "locations": [
+        {
+          "id": "oferta-del-dia:c6b60d09-1333-4887-a574-08df5abcc837:1",
+          "address": "Paseo Covadonga #54, local 104 BLDG 104, San Juan, PR 00901",
+          "latitude": 18.4657995,
+          "longitude": -66.1074304
         }
       ]
     }
