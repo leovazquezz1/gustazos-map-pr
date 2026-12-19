@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-18T22:10:19.767Z",
+  "updatedAt": "2026-12-19T05:26:23.778Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_oceanrestlounge3",
@@ -713,29 +713,6 @@
           "address": "Carr. 113 Km. 12.4 Sector La RomanaQuebradillas 00678PR",
           "latitude": 18.45451,
           "longitude": -66.93355
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_pokemoto9",
-      "source": "gustazos",
-      "restaurant": "Pokémoto Hawaiian Poké - Condado",
-      "offer": "$9.99 por un 'Poke Bowl' de 24oz que incluye: Huevo, aguacate, pepino, maíz, cebolla, salsa pokemoto chojang, repollo, rábano, jengibre y bolita de arroz + 1 Botella de agua Dasani",
-      "price": 9.99,
-      "discount": 23,
-      "image": "https://images.gustazos.com/storage/2026-11/6b00764b0d839_biodermal-clinic-2-.png",
-      "logo": "https://images.gustazos.com/storage/2025-08/68b19c03c9c6b_pokemoto01-300x300.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_pokemoto9",
-      "saleEndsAt": "2026-12-19T04:00:00.000Z",
-      "redemptionHours": [
-        "lunes a domingo de 10:00 a.m. a 10:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_pokemoto9:1",
-          "address": "1503 Calle LoízaSan Juan 00911PR",
-          "latitude": 18.45216299762175,
-          "longitude": -66.06352175889555
         }
       ]
     },
