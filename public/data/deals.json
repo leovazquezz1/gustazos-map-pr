@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-19T21:28:39.891Z",
+  "updatedAt": "2026-12-20T05:16:21.109Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_oceanrestlounge3",
@@ -492,7 +492,7 @@
       "image": "https://images.gustazos.com/storage/2026-12/6b10969a99356_6aa98d43751f8-6a5907a7b5d19-bunny01-dealpic.jpg",
       "logo": "https://images.gustazos.com/storage/2026-07/6a59078f89fcb_bunny01-300x300.jpg",
       "url": "https://www.gustazos.com/deals/Restaurants_bunnybubbletea3",
-      "saleEndsAt": "2026-12-20T05:00:00.000Z",
+      "saleEndsAt": "2026-12-29T05:00:00.000Z",
       "redemptionHours": [
         "lunes a viernes de 11:00 a.m. a 9:00 p.m.",
         "sábados y domingos de 12:00 p.m. a 9:00 p.m.",
@@ -594,29 +594,6 @@
           "address": "1 Tapia Street, Ocean ParkSan Juan 00911PR",
           "latitude": 18.453832,
           "longitude": -66.051865
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_elgauchoreal10",
-      "source": "gustazos",
-      "restaurant": "El Gaucho Real Restaurant - Caguas",
-      "offer": "$15 por 6 Empanadas Argentinas horneadas a escoger entre: Boricua (carne, plátano maduro y mozzarella); Espinaca y queso; Pollo y queso; Lujanera (pepperoni, jamón, tocineta y mozzarella); Carne; Carne y queso; Guayaba y queso; Queso entre otras + 2 Lattes de 8oz",
-      "price": 15,
-      "discount": 50,
-      "image": "https://images.gustazos.com/storage/2026-11/6afddfe4b2e11_6acfb7c713733-6a0cb1173e65d-69a85659cb0c2-6854c2cea63bc-dealpic-gaucho1-1-.jpg",
-      "logo": "https://images.gustazos.com/storage/2025-06/6854b8a8d2f37_logo-template-300x300-34-.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_elgauchoreal10",
-      "saleEndsAt": "2026-12-20T05:00:00.000Z",
-      "redemptionHours": [
-        "miércoles a sábado de 8:00 a.m. a 5:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_elgauchoreal10:1",
-          "address": "Urbanización Mariolga, PR-32 (Ave. Luis Muñoz Marín) esquina, Calle 25Caguas 00725PR",
-          "latitude": 18.217444882744637,
-          "longitude": -66.03386238417112
         }
       ]
     },
@@ -1152,6 +1129,29 @@
       "locations": [
         {
           "id": "oferta-del-dia:c6b60d09-1333-4887-a574-08df5abcc837:1",
+          "address": "Paseo Covadonga #54, local 104 BLDG 104, San Juan, PR 00901",
+          "latitude": 18.4657995,
+          "longitude": -66.1074304
+        }
+      ]
+    },
+    {
+      "id": "oferta-del-dia:19030907-6e02-4225-4f87-08df5c5c612e",
+      "source": "oferta-del-dia",
+      "restaurant": "La Vaca Enfurecida",
+      "offer": "La Vaca Enfurecida, San Juan: 2 Platos principales a escoger + 1 Acompañante por plato + 2 bebidas a escoger por $59",
+      "price": 59,
+      "discount": 51,
+      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/19030907-6e02-4225-4f87-08df5c5c612e/33b605b1.jpg",
+      "logo": null,
+      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/19030907-6e02-4225-4f87-08df5c5c612e",
+      "saleEndsAt": "2027-01-04T03:59:00.000Z",
+      "redemptionHours": [
+        "lunes a jueves y domingos: 11:00 AM a 11:00 PM, viernes y sábados: 11:00 AM hasta las 2:00 AM (para los que estiran el fin de semana)."
+      ],
+      "locations": [
+        {
+          "id": "oferta-del-dia:19030907-6e02-4225-4f87-08df5c5c612e:1",
           "address": "Paseo Covadonga #54, local 104 BLDG 104, San Juan, PR 00901",
           "latitude": 18.4657995,
           "longitude": -66.1074304
