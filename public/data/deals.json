@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-20T12:35:47.172Z",
+  "updatedAt": "2026-12-20T21:45:12.244Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_oceanrestlounge3",
@@ -741,29 +741,6 @@
       ]
     },
     {
-      "id": "gustazos:Restaurants_1950Condado11",
-      "source": "gustazos",
-      "restaurant": "1950 Condado",
-      "offer": "$39 por 2 Platos Principales a escoger entre: Churrasco de 10 oz con papas trufadas; Arroz “Estilo Campo”, que incluye arroz amarillo mezclado con habichuelas, plátanos maduros, churrasco, carne de cerdo, salchicha boricua, pollo y chorizo, servido con tostones; Pechuga de pollo a la parrilla, coronada con pico de gallo de tomates cherry, servida con arroz mamposteao y tostones; o Mofongo tradicional relleno de churrasco, servido con salsa criolla o al ajillo + 2 Mojitos clásicos o de sabores",
-      "price": 39,
-      "discount": 57,
-      "image": "https://images.gustazos.com/storage/2026-11/6af48669d2ea2_6ab2d898bafe1-double-click-smart-object-copy.png",
-      "logo": "https://images.gustazos.com/storage/2025-09/68c1ef24db5c3_195002-300x300.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_1950Condado11",
-      "saleEndsAt": "2026-12-20T21:00:00.000Z",
-      "redemptionHours": [
-        "lunes a domingo de 5:00 p.m. a 10:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_1950Condado11:1",
-          "address": "1210 Ave. AshfordSan Juan 00907PR",
-          "latitude": 18.4556336,
-          "longitude": -66.0734715
-        }
-      ]
-    },
-    {
       "id": "gustazos:Restaurants_maritimorest8",
       "source": "gustazos",
       "restaurant": "Marítimo Restaurant - Cabo Rojo",
@@ -899,8 +876,8 @@
         {
           "id": "oferta-del-dia:6772251a-b5ee-434e-eafc-08df4ef09d7a:1",
           "address": "968 Carre K.M 2.0, Las Coles, Río Grande, PR 00745",
-          "latitude": 18.3851173,
-          "longitude": -65.7725889
+          "latitude": 18.3839299,
+          "longitude": -65.7702189
         }
       ]
     },
