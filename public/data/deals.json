@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-20T21:45:12.244Z",
+  "updatedAt": "2026-12-21T05:53:00.804Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_oceanrestlounge3",
@@ -106,29 +106,6 @@
           "address": "Calle Jose Quinton #27Coamo 00769PR",
           "latitude": 18.080308,
           "longitude": -66.356942
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_xolotaco5",
-      "source": "gustazos",
-      "restaurant": "Xolo Taco Mexican Food - Condado",
-      "offer": "$37 por “La Taquiza” que incluye: 10 Tacos a escoger la proteína entre: Pastor, carnitas, tinga de pollo o carne molida (puedes dividir tu orden entre dos sabores) + Acompañante de guacamole y chips + 2 Margaritas clásicas, refrescos o agua",
-      "price": 37,
-      "discount": 43,
-      "image": "https://images.gustazos.com/storage/2026-11/6af60d182ea5c_6a8f12cf45fa2-68b0b9aba8499-dealpic-xolotaco-1-.jpg",
-      "logo": "https://images.gustazos.com/storage/2024-09/66f2ed80f2237_logo-xolotaco-300x300.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_xolotaco5",
-      "saleEndsAt": "2026-12-20T22:00:00.000Z",
-      "redemptionHours": [
-        "lunes a domingo de 12:00 p.m. a 10:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_xolotaco5:1",
-          "address": "1214 Ashford Avenue, CondadoSan Juan 00907PR",
-          "latitude": 18.4555508,
-          "longitude": -66.0734943
         }
       ]
     },
@@ -508,75 +485,6 @@
       ]
     },
     {
-      "id": "gustazos:Restaurants_Bodegar5",
-      "source": "gustazos",
-      "restaurant": "Bodegar - Condado",
-      "offer": "$35 por 2 Pizzas pequeñas hechas en horno de piedra a escoger entre: Carbonara, Mi Novia Margarita, L'Hawaiana, o Spicy Honey Pepperoni + 4 Cervezas Michelob Ultra o Medalla",
-      "price": 35,
-      "discount": 33,
-      "image": "https://images.gustazos.com/storage/2026-11/6af37376277b0_6aad5f2e7ab7a-632cdad1d3d3b-dp-pizza-0001-7r300725-2.jpg",
-      "logo": "https://images.gustazos.com/storage/2022-09/632dbbaccd4aa_300x300-logo.png",
-      "url": "https://www.gustazos.com/deals/Restaurants_Bodegar5",
-      "saleEndsAt": "2026-12-20T22:00:00.000Z",
-      "redemptionHours": [
-        "jueves y viernes de 4:00 p.m. a 9:00 p.m.",
-        "sábados y domingos de 9:00 a.m. a 9:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_Bodegar5:1",
-          "address": "1210 Ashford Ave.San Juan 00907PR",
-          "latitude": 18.455704,
-          "longitude": -66.070957
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_Bodegar14",
-      "source": "gustazos",
-      "restaurant": "Bodegar - Condado",
-      "offer": "$35 por una Tapa de Charcutería para 2 personas + 2 Tragos de Moscow Mule o Copas de vino blanco o tinto + 10% de Descuento en actividades privadas de hasta 40 personas, tales como bodas, baby showers, gender reveal, entre otros",
-      "price": 35,
-      "discount": 39,
-      "image": "https://images.gustazos.com/storage/2026-11/6af3745dd044f_6aad648070c9f-dp-0008-foto-principal.jpg",
-      "logo": "https://images.gustazos.com/storage/2022-09/632dbbaccd4aa_300x300-logo.png",
-      "url": "https://www.gustazos.com/deals/Restaurants_Bodegar14",
-      "saleEndsAt": "2026-12-20T22:00:00.000Z",
-      "redemptionHours": [
-        "jueves y viernes de 4:00 p.m. a 9:00 p.m.",
-        "sábados y domingos de 9:00 a.m. a 9:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_Bodegar14:1",
-          "address": "1210 Ashford Ave.San Juan 00907PR",
-          "latitude": 18.455704,
-          "longitude": -66.070957
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_ElBeerGarden5",
-      "source": "gustazos",
-      "restaurant": "El Beer Garden & Pizza Rústica - Distrito de Convenciones, San Juan",
-      "offer": "$23 por 1 Pizza mediana de 8 pedazos hecha en horno de piedra para compartir a escoger entre: Pepperoni, Goat Cheese, Barbecue Chicken, Hawaiana, Margarita o Vegetarian + 2 Bebidas a escoger entre: Medalla, Magna, Michelob Ultra, refrescos o botellas de agua + 10% de Descuento en aperitivos y bebidas adicionales el día de su visita + 10% de Descuento en Actividades privadas en el salón del restaurante con capacidad de 200 personas",
-      "price": 23,
-      "discount": 32,
-      "image": "https://images.gustazos.com/storage/2026-11/6af48a1b1c449_6a904013bd03a-68c3446cc5178-beergarden-dp-01.jpg",
-      "logo": "https://images.gustazos.com/storage/2025-04/680a8d09dc992_beer-garden3-300x300.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_ElBeerGarden5",
-      "saleEndsAt": "2026-12-20T22:00:00.000Z",
-      "redemptionHours": [],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_ElBeerGarden5:1",
-          "address": "Distrito de Convenciones San Juan 00907PR",
-          "latitude": 18.4540287,
-          "longitude": -66.0937053
-        }
-      ]
-    },
-    {
       "id": "gustazos:Restaurants_uvvarestaurant56",
       "source": "gustazos",
       "restaurant": "UVVA Restaurant - Hostería del Mar, Ocean Park",
@@ -717,30 +625,6 @@
       ]
     },
     {
-      "id": "gustazos:Restaurants_dizucchero23",
-      "source": "gustazos",
-      "restaurant": "Di Zucchero - Condado",
-      "offer": "$35 por 2 Pizzas pequeñas hecha en horno de piedra para a escoger entre: Carbonara, Mi Novia Margarita, L'Hawaiana o Spicy Honey Pepperoni + 4 Cervezas Michelob Ultra o Medalla, refrescos o agua",
-      "price": 35,
-      "discount": 33,
-      "image": "https://images.gustazos.com/storage/2026-11/6af3a214ef52f_6ac8125043c13-dp-0002-foto-principal-3-.jpg",
-      "logo": "https://images.gustazos.com/storage/2024-09/66f1e7cd50be5_logo-template-300x300-2024-09-23t175224.109.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_dizucchero23",
-      "saleEndsAt": "2026-12-20T22:00:00.000Z",
-      "redemptionHours": [
-        "martes a jueves de 4:00 p.m. a 10:00 p.m.",
-        "viernes a lunes de 12:00 p.m. a 9:30 p.m"
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_dizucchero23:1",
-          "address": "Avenida Ashford 1210San Juan 00907PR",
-          "latitude": 18.455704,
-          "longitude": -66.070957
-        }
-      ]
-    },
-    {
       "id": "gustazos:Restaurants_maritimorest8",
       "source": "gustazos",
       "restaurant": "Marítimo Restaurant - Cabo Rojo",
@@ -876,8 +760,8 @@
         {
           "id": "oferta-del-dia:6772251a-b5ee-434e-eafc-08df4ef09d7a:1",
           "address": "968 Carre K.M 2.0, Las Coles, Río Grande, PR 00745",
-          "latitude": 18.3839299,
-          "longitude": -65.7702189
+          "latitude": 18.3851173,
+          "longitude": -65.7725889
         }
       ]
     },
