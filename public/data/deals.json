@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-22T00:47:29.225Z",
+  "updatedAt": "2026-12-22T14:19:33.603Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_oceanrestlounge3",
@@ -34,30 +34,6 @@
           "address": "(Caribe Hilton) 1 Calle San GerónimoSan Juan 00901PR",
           "latitude": 18.4633907,
           "longitude": -66.0881382
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_RanchoOriginal6",
-      "source": "gustazos",
-      "restaurant": "El Rancho Original - Guavate, Cayey",
-      "offer": "$120 por Banquete familiar de NAVIDAD para 10 personas, que incluye: Lechón + Arroz con gandules + Ensalada de coditos + 1 Padrino",
-      "price": 120,
-      "discount": 47,
-      "image": "https://images.gustazos.com/storage/2026-12/6b20650d7399a_69335666efd6d-dealpic-rancho03.jpg",
-      "logo": "https://images.gustazos.com/storage/2024-12/6761dfdb2be8a_rancho01-300x300.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_RanchoOriginal6",
-      "saleEndsAt": "2026-12-22T04:00:00.000Z",
-      "redemptionHours": [
-        "lunes a domingo de 7:00 a.m. a 6:00 p.m.",
-        "miércoles, 24 de diciembre de 2026 de 7:00 a.m. a 2:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_RanchoOriginal6:1",
-          "address": "km 27.5, Carr. 184,Cayey 00736PR",
-          "latitude": 18.129975690893534,
-          "longitude": -66.07069260104481
         }
       ]
     },
