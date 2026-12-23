@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-23T14:03:12.414Z",
+  "updatedAt": "2026-12-23T23:12:46.358Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_oceanrestlounge3",
@@ -82,6 +82,29 @@
           "address": "Calle Jose Quinton #27Coamo 00769PR",
           "latitude": 18.080308,
           "longitude": -66.356942
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_aquabar1",
+      "source": "gustazos",
+      "restaurant": "Aqua Bar & Grill - Toa Baja",
+      "offer": "$49 por 2 Platos principales a escoger entre: Chuleta de cordero, chuleta Kan Kan o mofongo relleno de pollo, carne frita o carne ahumada + 1 Acompañante por plato a escoger entre: arroz mamposteao, yuca frita, papas fritas o amarillos + 2 Bebidas a escoger entre: sangría de la casa, mojito o margarita en las rocas",
+      "price": 49,
+      "discount": 57,
+      "image": "https://images.gustazos.com/storage/2026-12/6b1ad76d57cb5_layer-3-0002-aqua-26.jpg",
+      "logo": "https://images.gustazos.com/storage/2026-12/6b1ad767721d9_aqua.png",
+      "url": "https://www.gustazos.com/deals/Restaurants_aquabar1",
+      "saleEndsAt": null,
+      "redemptionHours": [
+        "sábados y domingos de 11:00 a.m. a 10:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_aquabar1:1",
+          "address": "Aqua by Dreams Hotel & Bar & Grill, Calle Manuel Enriquez km 1.8Toa Baja 00949PR",
+          "latitude": 18.463977504755412,
+          "longitude": -66.13993347452256
         }
       ]
     },
@@ -698,8 +721,8 @@
         {
           "id": "oferta-del-dia:6772251a-b5ee-434e-eafc-08df4ef09d7a:1",
           "address": "968 Carre K.M 2.0, Las Coles, Río Grande, PR 00745",
-          "latitude": 18.3839299,
-          "longitude": -65.7702189
+          "latitude": 18.3851173,
+          "longitude": -65.7725889
         }
       ]
     },
