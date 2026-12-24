@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-24T06:21:46.749Z",
+  "updatedAt": "2026-12-24T18:55:10.357Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_oceanrestlounge3",
@@ -352,7 +352,7 @@
       "image": "https://images.gustazos.com/storage/2026-12/6b1b1790b23a1_4.png",
       "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/128000/99805/33932d1487477dff823ca34e12b728a7.jpg",
       "url": "https://www.gustazos.com/deals/Restaurants_enfurecida39",
-      "saleEndsAt": "2026-12-27T04:00:00.000Z",
+      "saleEndsAt": null,
       "redemptionHours": [
         "lunes a domingos de 1:00 p.m. a 7:00 p.m."
       ],
@@ -700,8 +700,8 @@
         {
           "id": "oferta-del-dia:6772251a-b5ee-434e-eafc-08df4ef09d7a:1",
           "address": "968 Carre K.M 2.0, Las Coles, Río Grande, PR 00745",
-          "latitude": 18.3851173,
-          "longitude": -65.7725889
+          "latitude": 18.3839299,
+          "longitude": -65.7702189
         }
       ]
     },
