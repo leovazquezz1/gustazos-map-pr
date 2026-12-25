@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-24T18:55:10.357Z",
+  "updatedAt": "2026-12-25T06:24:04.213Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_oceanrestlounge3",
@@ -320,29 +320,6 @@
       ]
     },
     {
-      "id": "gustazos:Restaurants_boccados1",
-      "source": "gustazos",
-      "restaurant": "Boccado's Divino - Río Piedras",
-      "offer": "$35 por 2 Platos principales a escoger entre: Pasta o Risotto de camarones, Mofongo relleno de carne frita o camarones, Filete de mero con arroz mamposteado o Lasaña + 2 Copas de sangría de la casa o margaritas",
-      "price": 35,
-      "discount": 51,
-      "image": "https://images.gustazos.com/storage/2026-12/6b17281781ee9_layer-31-0000-princ-bocado.jpg",
-      "logo": "https://images.gustazos.com/storage/2026-12/6b1727de2be48_bocado.png",
-      "url": "https://www.gustazos.com/deals/Restaurants_boccados1",
-      "saleEndsAt": "2026-12-25T04:00:00.000Z",
-      "redemptionHours": [
-        "lunes a sábado de 10:00 a.m. a 10:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_boccados1:1",
-          "address": "Urb Santa Rita 1012 Calle GonzalezSan Juan 00925PR",
-          "latitude": 18.4017175,
-          "longitude": -66.0545648
-        }
-      ]
-    },
-    {
       "id": "gustazos:Restaurants_enfurecida39",
       "source": "gustazos",
       "restaurant": "La Vaca Enfurecida - Cabo Rojo y San Juan",
@@ -538,29 +515,6 @@
           "address": "Carr. 113 Km. 12.4 Sector La RomanaQuebradillas 00678PR",
           "latitude": 18.45451,
           "longitude": -66.93355
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_pokemoto10",
-      "source": "gustazos",
-      "restaurant": "Pokémoto Hawaiian Poké - Condado",
-      "offer": "¡2x1 en Boba Tea! $5.99 por 2 'Boba Tea' de 16oz con variedad de sabores a escoger entre: Taro, Matcha, fresa, coco, Cappuccino, melón, mangó o Thai",
-      "price": null,
-      "discount": 50,
-      "image": "https://images.gustazos.com/storage/2026-12/6b1310a13eecb_layer-3-0003-lavender-taro-splash-advertisement-2.jpg",
-      "logo": "https://images.gustazos.com/storage/2025-08/68b19c03c9c6b_pokemoto01-300x300.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_pokemoto10",
-      "saleEndsAt": "2026-12-25T04:00:00.000Z",
-      "redemptionHours": [
-        "lunes a domingo de 10:00 a.m. a 10:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_pokemoto10:1",
-          "address": "1503 Calle LoízaSan Juan 00911PR",
-          "latitude": 18.45216299762175,
-          "longitude": -66.06352175889555
         }
       ]
     },
