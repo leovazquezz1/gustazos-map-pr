@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-26T13:25:07.760Z",
+  "updatedAt": "2026-12-26T22:01:10.360Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_oceanrestlounge3",
@@ -57,6 +57,48 @@
           "address": "Aqua by Dreams Hotel & Bar & Grill, Calle Manuel Enriquez km 1.8Toa Baja 00949PR",
           "latitude": 18.463977504755412,
           "longitude": -66.13993347452256
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_brasasbargrill-vjs-4",
+      "source": "gustazos",
+      "restaurant": "Brasas Bar & Grill - Viejo San Juan",
+      "offer": "$32 por 2 Platos principales a escoger entre: Pechuga rellena de amarillo y queso en salsa de guayaba acompañada de mamposteao; Mero empanado en salsa de chorizo y plátano servido con majado del día; o Mofongo relleno de pernil en salsa cremosa de ajo + 2 Cervezas (Medalla, Michelob Ultra, Coors Light o Miller Lite), copas de vino o refrescos",
+      "price": 32,
+      "discount": 57,
+      "image": "https://images.gustazos.com/storage/2026-12/6b2c07069e035_layer-3-0000-principal.jpg",
+      "logo": "https://images.gustazos.com/storage/2026-12/6b2d514a52a3a_brasasdic222.png",
+      "url": "https://www.gustazos.com/deals/Restaurants_brasasbargrill-vjs-4",
+      "saleEndsAt": "2027-01-11T04:00:00.000Z",
+      "redemptionHours": [],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_brasasbargrill-vjs-4:1",
+          "address": "100 C. del MuelleSan Juan 00901PR",
+          "latitude": 18.464343065432733,
+          "longitude": -66.10684389787941
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_brasasbargrill-vjs-5",
+      "source": "gustazos",
+      "restaurant": "Brasas Bar & Grill - Viejo San Juan",
+      "offer": "$35 por 2 Platos de Brunch a escoger entre: ‘Chicken & Waffles Hot Honey’; ‘Avocado Toast’ en pan artesanal coronado con huevo frito, tomate, tocineta y semillas tostadas; u Omelette con queso, jamón, pimiento y cebolla, servido con papas + 2 Bebidas (Mimosa, café o jugo) + 1 ‘Mini French Toast Brûlée’ con crema y frutas frescas para compartir",
+      "price": 35,
+      "discount": 50,
+      "image": "https://images.gustazos.com/storage/2026-12/6b2c06615bfc7_layer-3-0012-principal-brunch.jpg",
+      "logo": "https://images.gustazos.com/storage/2026-12/6b2d513be2504_brasasdic222.png",
+      "url": "https://www.gustazos.com/deals/Restaurants_brasasbargrill-vjs-5",
+      "saleEndsAt": "2027-01-11T04:00:00.000Z",
+      "redemptionHours": [],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_brasasbargrill-vjs-5:1",
+          "address": "100 C. del MuelleSan Juan 00901PR",
+          "latitude": 18.464343065432733,
+          "longitude": -66.10684389787941
         }
       ]
     },
@@ -443,6 +485,30 @@
           "address": "Carretera 153 Km 12.8 Coamo 00769PR",
           "latitude": 18.0535607,
           "longitude": -66.3684259
+        }
+      ]
+    },
+    {
+      "id": "gustazos:Restaurants_LavandaCafe4",
+      "source": "gustazos",
+      "restaurant": "Lavanda Café - Quebradillas",
+      "offer": "$27 por Brunch para 2 personas que incluye: 2 Platos a escoger entre: 2 Pancakes de lavanda, 2 Waffles artesanales o 2 revoltillos, acompañados de tostadas y tu proteína favorita a escoger entre: tocineta, jamón o salchicha + 2 Bebidas (1 por persona) a escoger entre: Café, Lavanda's Honey Matcha, Limonada de Lavanda o Jugo de China",
+      "price": 27,
+      "discount": 45,
+      "image": "https://images.gustazos.com/storage/2026-11/6b07475e4cdcd_6a91e61484753-6a3d656cbe69a-dealpics-0000-principal-11-.jpg",
+      "logo": "https://images.gustazos.com/storage/2026-05/6a0f74d30794d_lavanda01-300x300.jpg",
+      "url": "https://www.gustazos.com/deals/Restaurants_LavandaCafe4",
+      "saleEndsAt": "2027-01-02T04:00:00.000Z",
+      "redemptionHours": [
+        "lunes, jueves y viernes de 8:00 a.m. a 2:00 p.m.",
+        "sábados de 8:00 a.m. a 11:00 a.m."
+      ],
+      "locations": [
+        {
+          "id": "gustazos:Restaurants_LavandaCafe4:1",
+          "address": "Carr. 113 Km. 12.4 Sector La RomanaQuebradillas 00678PR",
+          "latitude": 18.45451,
+          "longitude": -66.93355
         }
       ]
     },
