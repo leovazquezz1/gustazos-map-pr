@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-28T06:54:54.608Z",
+  "updatedAt": "2026-12-28T22:40:32.252Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_aquabar1",
@@ -570,7 +570,7 @@
       "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/2e1f6bf3-8829-4d2a-eefb-08df471453fc/5c354236.jpg",
       "logo": null,
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/2e1f6bf3-8829-4d2a-eefb-08df471453fc",
-      "saleEndsAt": "2026-12-31T03:59:00.000Z",
+      "saleEndsAt": "2027-01-04T03:59:00.000Z",
       "redemptionHours": [
         "Lunes a domingo de 11:00 a.m. a 9:00 p.m."
       ],
@@ -593,7 +593,7 @@
       "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/6772251a-b5ee-434e-eafc-08df4ef09d7a/f825bff8.jpg",
       "logo": null,
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/6772251a-b5ee-434e-eafc-08df4ef09d7a",
-      "saleEndsAt": "2027-01-01T03:59:00.000Z",
+      "saleEndsAt": "2027-01-04T03:59:00.000Z",
       "redemptionHours": [
         "lunes a viernes de 11:00 a.m. a 9:00 p.m."
       ],
@@ -708,7 +708,7 @@
       "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/5fc3db04-7270-422b-31b1-08df59f1e281/3fa2ef99.png",
       "logo": null,
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/5fc3db04-7270-422b-31b1-08df59f1e281",
-      "saleEndsAt": "2026-12-31T03:59:00.000Z",
+      "saleEndsAt": "2027-01-04T03:59:00.000Z",
       "redemptionHours": [
         "lunes a jueves y domingos: 11:00 AM a 11:00 PM, viernes y sábados: 11:00 AM hasta las 2:00 AM (para los que estiran el fin de semana)."
       ],
@@ -731,7 +731,7 @@
       "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/2b366fb2-db5e-4f24-a575-08df5abcc837/a85a5f8a.jpg",
       "logo": null,
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/2b366fb2-db5e-4f24-a575-08df5abcc837",
-      "saleEndsAt": "2027-01-01T03:59:00.000Z",
+      "saleEndsAt": "2027-01-04T03:59:00.000Z",
       "redemptionHours": [
         "Lunes a domingo de 8:30 a.m. a 10:00 p.m."
       ],
@@ -754,7 +754,7 @@
       "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/c6b60d09-1333-4887-a574-08df5abcc837/55be143b.jpg",
       "logo": null,
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/c6b60d09-1333-4887-a574-08df5abcc837",
-      "saleEndsAt": "2027-01-02T03:59:00.000Z",
+      "saleEndsAt": "2027-01-04T03:59:00.000Z",
       "redemptionHours": [
         "lunes a jueves y domingos: 11:00 AM a 11:00 PM, viernes y sábados: 11:00 AM hasta las 2:00 AM (para los que estiran el fin de semana)."
       ],
@@ -787,6 +787,29 @@
           "address": "Paseo Covadonga #54, local 104 BLDG 104, San Juan, PR 00901",
           "latitude": 18.4657995,
           "longitude": -66.1074304
+        }
+      ]
+    },
+    {
+      "id": "oferta-del-dia:c1b91f71-ff7d-4c61-a1b4-08df64eb5602",
+      "source": "oferta-del-dia",
+      "restaurant": "El Rancho Original, Guavate",
+      "offer": "¡Despide el Año con sabor a Guavate! Comida para (10) personas, Incluye: Arroz + Lechón + Ensalada de Coditos y más por $125",
+      "price": 125,
+      "discount": null,
+      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/c1b91f71-ff7d-4c61-a1b4-08df64eb5602/452dcf40.jpg",
+      "logo": null,
+      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/c1b91f71-ff7d-4c61-a1b4-08df64eb5602",
+      "saleEndsAt": "2026-12-31T03:59:00.000Z",
+      "redemptionHours": [
+        "miércoles, 31 de diciembre de 2026 antes de las 2:00 p.m."
+      ],
+      "locations": [
+        {
+          "id": "oferta-del-dia:c1b91f71-ff7d-4c61-a1b4-08df64eb5602:1",
+          "address": "Barrio Guavate Carr. 184 KM 27.5, Cayey, PR 00736",
+          "latitude": 18.128761,
+          "longitude": -66.0726177
         }
       ]
     }
