@@ -11,32 +11,8 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-27T22:27:17.917Z",
+  "updatedAt": "2026-12-28T06:54:54.608Z",
   "deals": [
-    {
-      "id": "gustazos:Restaurants_oceanrestlounge3",
-      "source": "gustazos",
-      "restaurant": "Ocean Restaurant and Lounge - Caribe Hilton, San Juan",
-      "offer": "$59 por Paella para 2 personas de carnes: Chorizo parrillero, Pollo y Longaniza + 2 Copas de vino tinto, blanco de la casa o sangría + Croquetas de Manchego y Jamón Serrano + Precio preferencial de $3 por 2 horas de estacionamiento",
-      "price": 59,
-      "discount": 61,
-      "image": "https://images.gustazos.com/storage/2026-12/6b199ddc32652_6abbe4a404260-6.png",
-      "logo": "https://images.gustazos.com/storage/2026-09/6abbe45d29dfd_disen-o-sin-ti-tulo-35-.png",
-      "url": "https://www.gustazos.com/deals/Restaurants_oceanrestlounge3",
-      "saleEndsAt": "2026-12-28T04:00:00.000Z",
-      "redemptionHours": [
-        "lunes a domingos de 12:00 p.m. a 8:00 p.m.",
-        "No es válido en las siguientes fechas: 27 de diciembre de 2026 al 2 de enero de 2027."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_oceanrestlounge3:1",
-          "address": "(Caribe Hilton) 1 Calle San GerónimoSan Juan 00901PR",
-          "latitude": 18.4633907,
-          "longitude": -66.0881382
-        }
-      ]
-    },
     {
       "id": "gustazos:Restaurants_aquabar1",
       "source": "gustazos",
@@ -673,29 +649,6 @@
           "address": "Calle Manuel Enrique 130, Palo Seco, PR 00949",
           "latitude": 18.4604047,
           "longitude": -66.1480271
-        }
-      ]
-    },
-    {
-      "id": "oferta-del-dia:5c258b68-6752-435f-f724-08df56297488",
-      "source": "oferta-del-dia",
-      "restaurant": "La Vaca Enfurecida",
-      "offer": "La Vaca Enfurecida, San Juan: 1 Corte de Carne Tomahawk de 2½ para compartir entre 2 + 2 Acompañantes + 2 Bebidas por $59",
-      "price": 59,
-      "discount": 51,
-      "image": "https://odd-prod.gfrcdn.net/ODD/images/offerapi/5c258b68-6752-435f-f724-08df56297488/e8dc08ea.png",
-      "logo": null,
-      "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c/oferta/5c258b68-6752-435f-f724-08df56297488",
-      "saleEndsAt": "2026-12-28T03:59:00.000Z",
-      "redemptionHours": [
-        "lunes a jueves y domingos: 11:00 AM a 11:00 PM, viernes y sábados: 11:00 AM hasta las 2:00 AM (para los que estiran el fin de semana)."
-      ],
-      "locations": [
-        {
-          "id": "oferta-del-dia:5c258b68-6752-435f-f724-08df56297488:1",
-          "address": "Paseo Covadonga #54, local 104 BLDG 104, San Juan, PR 00901",
-          "latitude": 18.4657995,
-          "longitude": -66.1074304
         }
       ]
     },
