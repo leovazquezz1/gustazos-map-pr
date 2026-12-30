@@ -11,7 +11,7 @@
       "url": "https://www.ofertadeldia.com/puerto-rico-ofertas/categoria/gastronomia/4d382ad7-9d97-461e-8eef-a553ea9ba33c"
     }
   ],
-  "updatedAt": "2026-12-29T20:08:10.693Z",
+  "updatedAt": "2026-12-30T06:47:36.823Z",
   "deals": [
     {
       "id": "gustazos:Restaurants_aquabar1",
@@ -153,7 +153,7 @@
       "image": "https://images.gustazos.com/storage/2026-11/6afdd069b6217_dealpic-thecatch5.jpg",
       "logo": "https://images.gustazos.com/storage/2022-07/62cc77a626c77_logo-the-catch-300x300.jpeg",
       "url": "https://www.gustazos.com/deals/Restaurants_thecatch10",
-      "saleEndsAt": "2026-12-30T04:00:00.000Z",
+      "saleEndsAt": "2027-01-06T04:00:00.000Z",
       "redemptionHours": [
         "miércoles y jueves de 3:00 p.m. a 9:00 p.m.",
         "viernes y sábados de 11:00 a.m. a 9:00 p.m."
@@ -313,61 +313,6 @@
       ]
     },
     {
-      "id": "gustazos:Restaurants_enfurecida37",
-      "source": "gustazos",
-      "restaurant": "La Vaca Enfurecida - San Juan",
-      "offer": "$59 por 1 Tomahawk de 2 ½ libras para 2 personas con 1 ensalada de la casa + 2 Acompañantes a escoger entre: Majado de viandas, arroz mamposteao, tostones de pana o plátano, papas fritas o batatas fritas + 2 Bebidas a escoger entre: mojito tradicional, sangría, margarita, botella de agua o refresco",
-      "price": 59,
-      "discount": 51,
-      "image": "https://images.gustazos.com/storage/2026-10/6ac7f2d8b5408_6a10926bd1617-68fba1b77a65a-68a8c54b3b31d-dealpic-lavacaenfurecida8.jpg",
-      "logo": "https://d18w6sy2vug4bi.cloudfront.net/storage/128000/99805/33932d1487477dff823ca34e12b728a7.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_enfurecida37",
-      "saleEndsAt": "2026-12-30T05:00:00.000Z",
-      "redemptionHours": [
-        "lunes a domingo de 1:00 p.m. a 7:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_enfurecida37:1",
-          "address": "Calle del TrenSan Juan rojo 00901PR",
-          "latitude": 18.46533739772697,
-          "longitude": -66.10614260737334
-        }
-      ]
-    },
-    {
-      "id": "gustazos:Restaurants_NachoLibre12",
-      "source": "gustazos",
-      "restaurant": "Nacho Libre Mexican Cantina - 2 Localidades",
-      "offer": "$35 por 6 Quesabirrias de carne de res + 2 Margaritas a escoger entre: Tradicional, coco, parcha o melón",
-      "price": 35,
-      "discount": 50,
-      "image": "https://images.gustazos.com/storage/2026-12/6b22abe1541f5_6af5d42924752-dp-0000-photo-26-.jpg",
-      "logo": "https://images.gustazos.com/storage/2025-05/682c9354d3b3d_logo-template-300x300-42-.jpg",
-      "url": "https://www.gustazos.com/deals/Restaurants_NachoLibre12",
-      "saleEndsAt": "2027-01-03T04:00:00.000Z",
-      "redemptionHours": [
-        "lunes a jueves de 11:00 a.m. a 10:00 p.m.",
-        "viernes de 11:00 a.m. a 11:00 p.m.",
-        "sábados de 12:00 p.m. a 11:00 p.m.",
-        "domingos de 1:00 p.m. a 10:00 p.m."
-      ],
-      "locations": [
-        {
-          "id": "gustazos:Restaurants_NachoLibre12:1",
-          "address": "155 Calle O’Neill, San Juan 00918PR",
-          "latitude": 18.423108160191738,
-          "longitude": -66.06156574410892
-        },
-        {
-          "id": "gustazos:Restaurants_NachoLibre12:2",
-          "address": "Calle José Celso Barbosa Esquina BetancesBayamón 00959PR",
-          "latitude": 18.400123547553317,
-          "longitude": -66.15478234153464
-        }
-      ]
-    },
-    {
       "id": "gustazos:Restaurants_bunnybubbletea3",
       "source": "gustazos",
       "restaurant": "Bunny Bubble Tea - Bayamón",
@@ -521,7 +466,7 @@
       "image": "https://images.gustazos.com/storage/2026-11/6afddbf493825_layer-3-0001-plato-1-recomiendo-foto-principal-.jpg",
       "logo": "https://images.gustazos.com/storage/2026-07/6a6290f215d94_hacienda01-300x300.jpg",
       "url": "https://www.gustazos.com/deals/Restaurants_haciendalafe15",
-      "saleEndsAt": "2026-12-31T04:00:00.000Z",
+      "saleEndsAt": "2027-01-14T04:00:00.000Z",
       "redemptionHours": [
         "jueves y domingos de 11:00 a.m. a 10:00 p.m.",
         "viernes y sábados de 11:00 a.m. a 11:00 p.m."
